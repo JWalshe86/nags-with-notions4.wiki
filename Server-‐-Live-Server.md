@@ -7,6 +7,11 @@ npm install -g live-server
 ```
 There was an [error](https://github.com/JWalshe86/dotfiles_github/wiki/permissions-%E2%80%90-global-npm-install) installing this but eventually got it installed.
 
+Also installing browser-sync
+```
+npm install -g browser-sync
+```
+
 In order to run the live server I type
 
 ```
