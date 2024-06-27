@@ -40,8 +40,8 @@ Used a media query and shifted the background img with the following code
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/0d0cd32e-99f4-4280-a559-679b4198991e)
 
 Looks okay
-![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/f088e4fa-25e0-4072-8a29-453bb667dbb4)
 
 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c66f1d2b-24c9-4814-9838-268270885081)
 
 
