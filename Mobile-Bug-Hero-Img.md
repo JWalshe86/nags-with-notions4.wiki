@@ -34,5 +34,5 @@ $(window).on("resize", function() {
 Looks better now. Set the margin bottomp to 0px for the default bootstrap css. 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/11b8e25d-cb0a-4f43-8707-bd0901aa4df5)
 
-
+Need to move hero-img more to the right on small screen
 
