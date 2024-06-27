@@ -1,4 +1,13 @@
-In order for the 'include html' to work I had to server the html using a server. I used [vim-live-server](https://github.com/wolandark/vim-live-server). In order to run the live server I type
+In order for the 'include html' to work I had to server the html using a server. I used [vim-live-server](https://github.com/wolandark/vim-live-server). 
+
+Firstly I had to import live-server. I used npm as per [live-server](https://www.npmjs.com/package/live-server). 
+
+```
+npm install -g live-server
+```
+There was an [error](https://github.com/JWalshe86/dotfiles_github/wiki/permissions-%E2%80%90-global-npm-install) installing this but eventually got it installed.
+
+In order to run the live server I type
 
 ```
 StartLiveServer
