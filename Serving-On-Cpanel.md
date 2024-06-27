@@ -13,3 +13,5 @@ zip -r nags-with-notions4.zip nags-with-notions4 -x '*.git*'
 * Open NWN4 folder
 * Select all & move to public_html
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/b55aa3ba-0d7c-4009-bed4-8d8ac94b2526)
+
+Go to [NWN](http://nagswithnotions.ie/)
