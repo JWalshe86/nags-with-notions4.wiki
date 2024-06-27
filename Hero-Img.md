@@ -44,4 +44,8 @@ Looks okay
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c66f1d2b-24c9-4814-9838-268270885081)
 
+Added a darker background to text & some curvature
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/7ecac2f4-1cef-4b6d-8f7b-725bd2d89ad1)
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c5204d02-30cb-40dc-ace4-9186d08141e8)
 
