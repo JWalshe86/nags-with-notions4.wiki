@@ -36,3 +36,11 @@ Looks better now. Set the margin bottomp to 0px for the default bootstrap css.
 
 Need to move hero-img more to the right on small screen
 
+Used a media query and shifted the background img with the following code
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/0d0cd32e-99f4-4280-a559-679b4198991e)
+
+Looks okay
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/74a064f6-893a-4b20-8b03-dc39fffdde12)
+
+
+
