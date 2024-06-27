@@ -1,2 +1,3 @@
 Mobile hero image spreading 
-![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/8f9596a3-9482-4cc7-8da1-20028b509503)
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/609826ee-4888-443e-a3ae-9d8e476c7d2f)
+
