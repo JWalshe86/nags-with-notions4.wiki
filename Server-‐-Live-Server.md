@@ -20,3 +20,8 @@ StartLiveServer
 ```
 
 In the vim command line. It defaults to localhost:8080 but can be changed with e.g StartLiveServerOnPort 9000
+
+StartLiveServer started working after the following command:
+```
+git clone https://github.com/wolandark/vim-live-server.git ~/.vim/pack/plugins/start/vim-live-server/
+```
