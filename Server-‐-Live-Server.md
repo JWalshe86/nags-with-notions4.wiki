@@ -15,6 +15,10 @@ npm install -g browser-sync
 In order to run the live server I type
 
 ```
+
+Running now
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/9232ca93-d4e2-4f90-8e6f-39eeb30a4e9f)
+
 StartLiveServer
 
 ```
