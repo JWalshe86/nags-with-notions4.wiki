@@ -1,4 +1,38 @@
 CSS Hero image spreading 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/609826ee-4888-443e-a3ae-9d8e476c7d2f)
 
+I implemented everything from this code pen. It uses Bootstrap 5, js, css & the jumbotron class
+https://codepen.io/eversionsystems/pen/YOmqdj
+
+I created a main.html in the templates folder. I then included this in the index.html & wrapped it with the body element.
+```
+<div class="jumbotron jumbotron-fluid">
+  <div class="container">
+    <h1 class="display-4">Fluid jumbotron</h1>
+    <p>This is a modified jumbotron that occupies the entire horizontal space of its parent.</p>
+  </div>
+</div>
+```
+I added the javascript to this main.html page
+```
+.jumbotron {
+  color: white;
+  background-image: url("https://images.unsplash.com/photo-1438109491414-7198515b166b?q=80&fm=jpg&s=cbdabf7a79c087a0b060670a6d79726c");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+```
+I created a seperate main.css
+```
+$(".jumbotron").css({ height: $(window).height() + "px" });
+
+$(window).on("resize", function() {
+  $(".jumbotron").css({ height: $(window).height() + "px" });
+});
+```
+Looks better now. Set the margin bottomp to 0px for the default bootstrap css. 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/11b8e25d-cb0a-4f43-8707-bd0901aa4df5)
+
+
 
