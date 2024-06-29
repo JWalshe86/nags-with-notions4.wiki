@@ -236,7 +236,7 @@ Looks well on desktop
 Looks well on mobile
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c267e7c6-655b-4d6e-87e8-833b389fbbf3)
 
-##Menu Text
+## Menu Text
 Taken from [Original NWN](https://github.com/JWalshe86/nags-with-notions/blob/main/menu.html)
 
 ```
