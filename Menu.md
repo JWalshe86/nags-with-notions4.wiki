@@ -303,6 +303,8 @@ Taken from [Original NWN](https://github.com/JWalshe86/nags-with-notions/blob/ma
 ![sauces](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/caa2fe46-6e10-4623-8129-562bddb17f85)
 
 
+Menu Image Base
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/955f6cff-93da-4c51-b06f-1f7b80893293)
 
 
 
