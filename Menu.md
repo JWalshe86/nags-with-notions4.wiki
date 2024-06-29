@@ -1,5 +1,7 @@
 Template taken from [codepen](https://codepen.io/noirsociety/pen/GRLozxg)
 
+### bug The js wouldn't work and I removed the css
+
 HTML
 ```
 <main>
