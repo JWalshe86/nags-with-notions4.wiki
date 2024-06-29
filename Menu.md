@@ -239,3 +239,57 @@ Looks well on mobile
 ##Menu Text
 Taken from [Original NWN](https://github.com/JWalshe86/nags-with-notions/blob/main/menu.html)
 
+```
+<div class="menus">
+                <div class="menu-items">
+                    <div class="menu-title">Pizzas</div>
+                    <div class="single-menu">
+                        <span>€14</span>
+                        <img src="./assets/images/mozzerela-pizza-400px.jpg" alt="image of Pepperoni pizza">
+                        <h4>Pony Soprano</h4>
+                        <p>Sourdough Base, Tomato Sauce, Mozzorella, Wooded Pig Pepperoni <br> Garlic Oil & Fresh
+                            Rockets <i>(G) (D)</i></p>
+                    </div>
+                    <div class="single-menu">
+                        <span>€14</span>
+                        <img src="./assets/images/blue-cheese-400px.jpg" alt="image of Pepperoni pizza">
+                        <h4>Feeling a Little Blue</h4>
+                        <p>Sourdough Base, Tomato Sauce, Mozzorella, Boyne Valley Cheese, Carmelised <br> onion, Pear,
+                            Walnuts, Fresh Rocket & Parmigiano Reggiano <i>(G) (D) (N)</i></p>
+                    </div>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-title">toasties</div>
+                    <div class="single-menu">
+                        <span>€12</span>
+                        <img src="./assets/images/menu-images/margherita-for-mares.jpg" alt="image of toasted sandwich with chips">
+
+                        <h4>Margherita for Mares</h4>
+                        <p>Sourdough base, Tomato Sauce, Parmigiano Reggiano, Mozzorella, Fresh basil, Extra Virgin Olive Oil <i>(G) (D)</i></p>
+                    </div>
+                    <div class="single-menu">
+                        <span>€10</span>
+                        <img src="./assets/images/menu-images/garlic-pizza-bread-1.webp" alt="image of Pepperoni pizza">
+                        <h4>Who's Taking The Horse to France?</h4>
+                        <p>Sourdough base with Garlic Butter, Mozzorella and Rosemary <i>(G) (D)</i> </p>
+                    </div>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-title">Extras</div>
+                    <div class="single-menu">
+                        <span>€13</span>
+                        <img class="gourmet-chips" src="./assets/images/imgs-change-800px/no-animals-here.png"
+                            alt="image of 2 bags of chips">
+                        <h4>No Animals Here (Vegan)</h4>
+                        <p>Sourdough base, Tomato Sauce, Vegan Mozzorella, Carmelised Onion, Green Olives, Vegan Pesto & Rocket <i>(G) (N) (S)</i></p>
+                    </div>
+                    <div class="single-menu">
+                        <span>€1.50</span>
+                        <img src="./assets/images/menu-images/sauces.jpg" alt="image of nachos">
+                        <h4>Crust Dips</h4>
+                        <p> Garlic Aioli (E), <br> Vegan Garlic Aioli (M), <br> Chilli <i>Honey</i> Dip</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+```
