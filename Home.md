@@ -1,1 +1,1 @@
-[Hero Image](https://github.com/JWalshe86/nags-with-notions4/wiki/Hero-Img)
+* [Hero Image](https://github.com/JWalshe86/nags-with-notions4/wiki/Hero-Img)
