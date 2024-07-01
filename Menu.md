@@ -309,6 +309,8 @@ Menu Image Base
 Menu text taken from [Instagram](https://www.instagram.com/p/C6Vva02MMaq/)
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/9baa9b12-d890-4dd6-a859-669d50edaca5)
 
+Updated pizzas imgs & text
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/68fc1e1d-e1c2-4fc4-b3c8-ecafd7368c0f)
 
 
 
