@@ -118,5 +118,7 @@ Resized the images
 Better on mobile
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/2708b7ff-098e-47e5-bf70-01e78407cbc6)
 
+Removed blurry images
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/a226babb-b1f0-4c8e-bd60-445cba41890c)
 
 
