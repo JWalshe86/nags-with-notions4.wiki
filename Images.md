@@ -96,5 +96,17 @@ Code:
    </div>
 </div>
 
-
 ```
+Going to adapt the following video into the img cards [bootstrap responsive cards](https://youtu.be/PwEvMY7nnY8?si=xv4UgayPqfq3inU2)
+
+* Wrapping all content in a container div to make it responsive
+* Wrap all the columns in a row
+* Used [imagy.app](https://imagy.app/image-aspect-ratio-changer/) to make all images 2:3 ratio
+* Had to change img class back from card-img-top to img-responsive
+* Setting class="col-lg-4 col-12 col-md-6" for each card made them responsive on all screens
+* Used g for gutter in row to create space between cards `<div class="row g-3">`
+
+Need to resize 3 of the images
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/2c3badab-3581-4289-86cf-b6d68bc5da9b)
+
+
