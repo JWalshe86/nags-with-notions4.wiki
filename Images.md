@@ -32,6 +32,7 @@ Using Card Decks:
   </div>
 </div>
 ```
+### Using img-respsonive class
 
 Took this code from [stackoverflow_answer](https://stackoverflow.com/questions/16466240/adjusting-and-image-size-to-fit-a-div-with-bootstrap):
 
@@ -46,4 +47,54 @@ img-fluid didn't work but `img-responsive` did. This is because I'm using bootst
 looks much better
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/35d2447c-6b19-4208-9c87-4440f9781270)
 
+All images looking better on mobile 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/e0156efb-507b-4d21-8130-9b3b322c9ab3)
+Code: 
+```
+<div class="card-deck">
+  <div class="container">
+     <div class="col-md-4" style="padding-left: 0px;  padding-right: 0px;">
+        <img src="media/margherita-for-mares.jpg" alt="Card image cap" class='img-responsive'>
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+     </div>
+   </div>
+  <div class="container">
+     <div class="col-md-4" style="padding-left: 0px;  padding-right: 0px;">
+        <img src="media/no-animals-here-resized.jpg" alt="Card image cap" class='img-responsive'>
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+     </div>
+   </div>
+  <div class="container">
+     <div class="col-md-4" style="padding-left: 0px;  padding-right: 0px;">
+        <img src="media/pony_soprano.jpg" alt="Card image cap" class='img-responsive'>
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+     </div>
+   </div>
+  <div class="container">
+     <div class="col-md-4" style="padding-left: 0px;  padding-right: 0px;">
+        <img src="media/feeling_blue.jpg" alt="Card image cap" class='img-responsive'>
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+     </div>
+   </div>
+  <div class="container">
+     <div class="col-md-4" style="padding-left: 0px;  padding-right: 0px;">
+        <img src="media/horse-to-france.jpg" alt="Card image cap" class='img-responsive'>
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+     </div>
+   </div>
+  <div class="container">
+     <div class="col-md-4" style="padding-left: 0px;  padding-right: 0px;">
+        <img src="media/sauces.jpg" alt="Card image cap" class='img-responsive'>
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This card has even longer content than the first to show that equal height action.</p>
+     </div>
+   </div>
+</div>
 
+
+```
