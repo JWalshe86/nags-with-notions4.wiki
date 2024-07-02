@@ -42,7 +42,7 @@ Took this code from [stackoverflow_answer](https://stackoverflow.com/questions/1
     </div>
 </div>
 ```
-img-fluid didn't work but `img-responsive` did. 
+img-fluid didn't work but `img-responsive` did. This is because I'm using bootstrap 3.4.1
 looks much better
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/35d2447c-6b19-4208-9c87-4440f9781270)
 
