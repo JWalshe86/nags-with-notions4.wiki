@@ -46,5 +46,4 @@ img-fluid didn't work but `img-responsive` did. This is because I'm using bootst
 looks much better
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/35d2447c-6b19-4208-9c87-4440f9781270)
 
-Updated bootstrap & img-fluid now works
 
