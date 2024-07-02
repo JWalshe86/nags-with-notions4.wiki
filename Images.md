@@ -109,4 +109,14 @@ Going to adapt the following video into the img cards [bootstrap responsive card
 Need to resize 3 of the images
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/2c3badab-3581-4289-86cf-b6d68bc5da9b)
 
+Resized the images
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/f1285590-79bb-4d80-ac87-078f22c88913)
+
+3 images are blurry though
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c8ecaf54-479b-44ef-bb91-d68927138400)
+
+Better on mobile
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/2708b7ff-098e-47e5-bf70-01e78407cbc6)
+
+
 
