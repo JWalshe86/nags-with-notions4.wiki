@@ -25,3 +25,6 @@ On live site
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/a3eb9a06-5b05-4012-af83-28475ec9d31c)
 
+:tada:
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/5bc8a5e0-cfdb-4988-804f-d21f26c7505d)
+
