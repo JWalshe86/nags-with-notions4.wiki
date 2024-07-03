@@ -1,6 +1,7 @@
 # Details
+enquiry forms to
 ```
-enquiry forms to hello@nagswithnotions.com
+ hello@nagswithnotions.com
 ```
 template: [karlitostrim](https://www.karlitostrim.com/private-hire)
 
