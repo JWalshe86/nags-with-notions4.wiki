@@ -49,3 +49,5 @@ Added a darker background to text & some curvature
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c5204d02-30cb-40dc-ace4-9186d08141e8)
 
+Going to try this bootstrap hero image [Bootstrap Hero Section](https://youtu.be/pEwA4-Mmnj8?si=2GkeI4PneBIwArrS)
+
