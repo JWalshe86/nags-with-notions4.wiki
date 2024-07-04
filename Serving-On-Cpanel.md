@@ -28,6 +28,16 @@ Response re getting git version control
 
 Following [this](https://youtu.be/tGjhA8hwRDA?si=BvvSKwmHH7RLIxKQ)
 Need to get a SSL cert first. Going to use this [Web Host Tutorials vid](https://youtu.be/ZuumiiKC1NA?si=ZBc5mXj1BfFeH8oH)
+Using [zerossl.com](https://app.zerossl.com/)
+Using this [medium article](https://app.zerossl.com/certificate/verify/cb644df16d89e4ef86d1e827d782884a) to verify through HTTP file upload.
+
+:tada:
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/17a22149-be75-463f-99e1-c981780570bd)
+
+:tada:
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/22d11bae-69be-4e9d-83db-781d7d53fcee)
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/a88472db-b8b2-444b-a7f4-9d6e9980f63a)
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/4c2ef885-6c90-4f84-8915-e2fe77ec7303)
 
 
 
