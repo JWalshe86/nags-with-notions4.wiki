@@ -9,3 +9,6 @@ Added font awesome script to index.html head
 
 Added styling to footer. CSS needs refactoring
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/146c81ef-2f82-4cac-bf68-445b1abff845)
+
+Footer deploying differently on cpanel 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/ba7b633d-9e30-4d84-9050-a4cfe115d92f)
