@@ -29,3 +29,50 @@ On live site
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/5bc8a5e0-cfdb-4988-804f-d21f26c7505d)
 
 ## Creating Email form
+
+Taking the code below from [bootstrap forms](https://getbootstrap.com/docs/4.3/components/forms/)
+```
+<form>
+  <div class="form-group">
+    <label for="exampleInputEmail1">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
+    <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.</small>
+  </div>
+  <div class="form-group">
+    <label for="exampleInputPassword1">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+  </div>
+  <div class="form-group form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+```
+
+Remove & edit some pieces:
+```
+<form action="https://formsubmit.co/hello@nagswithnotions.com" method="POST">
+  <div class="form-group">
+    <label for="exampleInputEmail1">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
+    <small id="emailHelp" class="form-text text-muted">We'll never share your email with anyone else.</small>
+  </div>
+  <div class="form-group">
+    <label for="exampleFormControlTextarea1">Example textarea</label>
+    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+  <input type="hidden" name="_subject" value="New email woooo!">
+  <input type="hidden" name="_next" value="http://nagswithnotions.ie/templates/thankyou.html"> 
+</form>
+```
+May need to do this as form is too wide
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/80fb1292-82e8-4d89-bfcc-036f7f9be76e)
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/53970f5e-ecae-4d13-8f2a-fffe02298e65)
+
+Using a container appears to have centered form
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/d018294a-d9e4-472f-aa0b-cb65c0a33e7e)
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/44b8dca8-b8c4-405d-8bed-24402970984b)
