@@ -24,8 +24,10 @@ This is the response re getting a terminal
 Response re getting git version control
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/9b1fa266-dd73-44c9-89e6-ee7048acfbc3)
 
+## Adding SSL
 
-
+Following [this](https://youtu.be/tGjhA8hwRDA?si=BvvSKwmHH7RLIxKQ)
+Need to get a SSL cert first. Going to use this [Web Host Tutorials vid](https://youtu.be/ZuumiiKC1NA?si=ZBc5mXj1BfFeH8oH)
 
 
 
