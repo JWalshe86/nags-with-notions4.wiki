@@ -76,3 +76,9 @@ Using a container appears to have centered form
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/d018294a-d9e4-472f-aa0b-cb65c0a33e7e)
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/44b8dca8-b8c4-405d-8bed-24402970984b)
+
+Some extra css on the container appears to have centered it 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/ee3fefe1-6581-4a65-8831-27bc253e381c)
+
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/1bc9e070-5dca-4b33-af56-fbc6b2220e44)
