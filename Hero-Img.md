@@ -62,3 +62,9 @@ This is the code. I think the originals better.
     <button id='btn' class='btn btn-dark btn-lg' type="button">Book Here</button>
 </header>
 ```
+Back to original
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/d33558e1-f34f-402a-a8da-33d9dd977aa7)
+Going to follow this [youtube](https://www.youtube.com/watch?v=6KSKn9xIxUQ)
+
+I think this looks better
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/085796d7-86b8-4e1f-a29e-82cd2b5261a5)
