@@ -51,3 +51,6 @@ Added a darker background to text & some curvature
 
 Going to try this bootstrap hero image [Bootstrap Hero Section](https://youtu.be/pEwA4-Mmnj8?si=2GkeI4PneBIwArrS)
 
+Doesn't look great wide screen
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/1fc8f827-0eaa-4c12-99c4-f6b285e11bb5)
+
