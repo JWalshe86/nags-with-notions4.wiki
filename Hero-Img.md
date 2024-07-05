@@ -54,6 +54,7 @@ Going to try this bootstrap hero image [Bootstrap Hero Section](https://youtu.be
 Doesn't look great wide screen
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/1fc8f827-0eaa-4c12-99c4-f6b285e11bb5)
 
+This is the code. I think the originals better.
 ```
 <header id='header1' class='p-4 my-2 rounded-3 container'>
      <h1 class='display-5 fw-bold'>Pizzas</h1>
