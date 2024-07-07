@@ -156,24 +156,10 @@ Split screen image working now using bootstrap - no issues with other containers
 Used 'mix and match' from [bootstrap](https://getbootstrap.com/docs/4.1/layout/grid/)
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/b253c214-9926-4b48-8b62-5e87a19d0525)
 
-```
-<div class="jumbotron jumbotron-fluid">
-  <div class="container p-4 my-2 rounded-3">
-    <h1 class="display-4 fw-bold">Sourdough Pizzas</h1>
-    <p class='col lead'>Available for hire. A perfect addition to your special event</p>
-     <button id='btn' class='btn btn-lg' type="button">Book Here</button>
-  </div>
-</div>
+Looking better again
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/f3df7ca4-1db8-4d8c-8a03-4d33aa117e9d)
 
-<link rel="stylesheet" href="static/css/main.css">
-
-<script>
-$(".jumbotron").css({ height: $(window).height() + "px" });
-
-$(window).on("resize", function() {
-  $(".jumbotron").css({ height: $(window).height() + "px" });
-});
+Booking below image on mobile
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/8545ee92-05b3-47d3-81e5-745f8fea434e)
 
 
-</script>
-```
