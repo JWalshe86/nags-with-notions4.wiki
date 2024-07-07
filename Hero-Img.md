@@ -152,3 +152,6 @@ body > div:nth-child(1) > header > main > div > img{
 Moving back 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/63c1179f-8c90-4b84-a7a8-9bc519ba1d59)
 
+Split screen image working now using bootstrap - no issues with other containers
+Used 'mix and match' from [bootstrap](https://getbootstrap.com/docs/4.1/layout/grid/)
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/b253c214-9926-4b48-8b62-5e87a19d0525)
