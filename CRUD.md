@@ -25,4 +25,4 @@ Get this error
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c001b745-ecf7-4720-ab65-fcdbcca02f50)
 
-
+## Need to [create symlink between project & htdocs ](https://brettclapper.wordpress.com/2012/07/06/how-to-create-a-symbolic-link-to-htdocs-in-xampp-on-ubuntu/)
