@@ -63,4 +63,11 @@ This is where I got the httpd.conf solution
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/20e5b84c-ad4d-4d4b-adfb-41fc6e9df92e)
 
+To run the xampp gui
+```
+sudo /opt/lampp/manager-linux-x64.run
+```
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/70658296-c3d3-4900-9e55-a461e0c15e73)
+
 
