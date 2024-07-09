@@ -107,3 +107,6 @@ http://localhost/phpMyAdmin
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/7a19927d-03b5-45a0-90fd-b2c9a4eb9843)
 
+Changed permissions to tmp dir and get the following:
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/a94d9004-89f7-4f41-a142-e4ee59ca2406)
+
