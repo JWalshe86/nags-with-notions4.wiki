@@ -8,6 +8,8 @@ Created signUp.php, login.php & connection.php in root folder
 Several tutorials go to xampp
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/6c16bea4-2a15-43f4-8047-0a7fb3de5eaf)
 
+## Installing xampp
+
 Using [How to install xampp on Ubuntu](https://phoenixnap.com/kb/how-to-install-xampp-on-ubuntu)
 
 Installed net-tools
