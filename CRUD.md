@@ -57,4 +57,10 @@ Changing the owner of the projects dir in the htdocs folder to 'johnwalshe' and 
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/769c2735-934f-4868-bcba-9b16834d8edd)
 
+This is where I got the httpd.conf solution 
+
+[403 access error apache](https://stackoverflow.com/questions/60052142/macos-xampp-access-forbidden-error-403-you-dont-have-permission-to-access-the)
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/20e5b84c-ad4d-4d4b-adfb-41fc6e9df92e)
+
 
