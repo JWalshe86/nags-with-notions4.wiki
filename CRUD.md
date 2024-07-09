@@ -46,3 +46,15 @@ Trying to restart apache
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/5583f3b3-30de-426a-9b83-47b214994c4c)
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/9d566c86-3faf-4829-ad04-40b28bea673b)
+
+I created a 'tests' folder in htdocs and this worked, so it's the symlink
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/74d3c141-2458-4374-b5e4-f3b6a06640c7)
+
+🎉 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/64d42293-e8db-4933-b638-9ee670c3fc52)
+
+Changing the owner of the projects dir in the htdocs folder to 'johnwalshe' and in the 'httpd.conf' file changing the User from daemon to johnwalshe appeared to fix the issue 
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/769c2735-934f-4868-bcba-9b16834d8edd)
+
+
