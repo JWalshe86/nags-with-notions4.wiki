@@ -1,6 +1,6 @@
 # Adding Crud Functionality
 
-Going to use [FidelTech](https://youtu.be/V0InsRBl_G4?si=dyVz0kNvCzRvY6tk)
+Going to use [FidelTech](https://youtu.be/V0InsRBl_G4?si=dyVz0kNvCzRvY6tk)'s youtube video
 
 Created a crud branch
 Created signUp.php, login.php & connection.php in root folder
