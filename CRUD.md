@@ -73,3 +73,37 @@ sudo /opt/lampp/manager-linux-x64.run
 🎉 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/7eda4fc9-d6a5-4f8c-8441-202814aabc6c)
 
+## signUP.php
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Sign Up</title>
+</head>
+<body>
+	<div class="form">
+	<form action="" method='post'>
+            <input type='text' name="name" placeholder='Name'>
+            <input type='text' name="lastName" placeholder='Last Name'>
+            <input type='text' name="email" placeholder='Email'>
+            <input type='text' name="password" placeholder='Password'>
+            <input type='text' name="confiPassword" placeholder='Confirm Password'>
+        </form>
+        </div>
+</body>
+</html>
+```
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/d0b0494e-b8ab-4754-9908-69ab6ce5312d)
+
+SignUP
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/eb36a882-09ba-4be9-a5a7-37ff569a9ce1)
+
+## Connecting to mysql
+```
+http://localhost/phpMyAdmin
+```
+
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/7a19927d-03b5-45a0-90fd-b2c9a4eb9843)
+
