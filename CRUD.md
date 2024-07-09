@@ -70,4 +70,6 @@ sudo /opt/lampp/manager-linux-x64.run
 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/70658296-c3d3-4900-9e55-a461e0c15e73)
 
+🎉 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/7eda4fc9-d6a5-4f8c-8441-202814aabc6c)
 
