@@ -26,3 +26,23 @@ Get this error
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c001b745-ecf7-4720-ab65-fcdbcca02f50)
 
 ## Need to [create symlink between project & htdocs ](https://brettclapper.wordpress.com/2012/07/06/how-to-create-a-symbolic-link-to-htdocs-in-xampp-on-ubuntu/)
+
+```
+sudo ln -s ~/projects/nags-with-notions4 /opt/lampp/htdocs
+
+```
+This worked [xampp-access-forbidden-php](https://stackoverflow.com/questions/17816732/xampp-access-forbidden-php)
+but getting page not found now 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/563d1979-d97a-48fc-8d69-1abf18dc3b1b)
+
+Symlink to projects present but getting 403 permission errors
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/f1102ad8-5db4-48ab-abeb-612a8b471213)
+
+This isn't working:
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/a4837374-83af-45a9-ac3a-1bf840049af9)
+
+Trying to restart apache
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/5583f3b3-30de-426a-9b83-47b214994c4c)
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/9d566c86-3faf-4829-ad04-40b28bea673b)
