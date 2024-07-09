@@ -110,3 +110,20 @@ http://localhost/phpMyAdmin
 Changed permissions to tmp dir and get the following:
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/a94d9004-89f7-4f41-a142-e4ee59ca2406)
 
+From this reset mysql password [article](http://localhost/dashboard/docs/reset-mysql-password.html)
+I changed the password 
+```
+/opt/lampp/bin/mysqladmin --user=root password 'new password'
+```
+Get this error now
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/6b8ad504-fd9b-47e3-93bf-939b305efdfc)
+
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/2dbc5184-ae41-430e-aa51-6155d8028b64)
+
+Went to config.inc.php and entered password:
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/7efd3524-3c70-46bd-bbf3-59e078c069ad)
+
+🎉 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/f85a90cc-710f-4456-b3ee-677bf11d937a)
+
+
