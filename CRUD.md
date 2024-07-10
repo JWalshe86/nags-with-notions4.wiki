@@ -133,3 +133,41 @@ Went to config.inc.php and entered password:
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/f85a90cc-710f-4456-b3ee-677bf11d937a)
 
 
+Created CRUDsystem database
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/e122caf6-e1ec-41ff-8d6d-3637f3bacd30)
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/d740b263-1bc1-40da-8c43-206dff648a10)
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/e7c978ef-8822-411e-829b-b9dab2036c14)
+
+PHP to connect to mysql
+```
+<?php
+     class crud{
+	public static function conect()
+	{
+		try{
+		$con=new PDO('mysql:localhost:host; dbname=crudsystem', 'root','');
+		return $con;
+		} catch (PDOException $error1){
+                    echo 'Something went wrong, it was not possible to connect you to the database'.$error1->getMessage();
+		}catch (Exception $error2){
+		   echo 'Generic error|'.$error2->getMessage();
+		}
+	}
+     
+     }
+
+?>
+```
+Test to check connection in signUP.php
+```
+ <?php
+        require('./connection.php');
+        if (isset($_POST['signUP_button'])) {
+	   echo 'It is working!';
+	}
+
+     ?>
+```
+
+🎉 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/31320d07-937a-4499-88ea-25f386f2e4da)
