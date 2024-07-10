@@ -171,3 +171,7 @@ Test to check connection in signUP.php
 
 🎉 
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/31320d07-937a-4499-88ea-25f386f2e4da)
+
+Getting this error:
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c3e7d93e-3bdc-44bb-822f-c506b1375e27)
+
