@@ -175,3 +175,9 @@ Test to check connection in signUP.php
 Getting this error:
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/c3e7d93e-3bdc-44bb-822f-c506b1375e27)
 
+Changed root password to default password. Screen shows empty now. 
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/e602b807-56ee-45fd-ad1d-1f9de3886ff6)
+🎉 Had incorrect table name
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/1b6f4c41-bb73-43a4-868b-815ca451fdd4)
+Can see entry in phpMyAdmin
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/6ea98bc3-53f2-4c2b-b436-ce74109b8262)
