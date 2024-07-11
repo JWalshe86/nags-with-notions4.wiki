@@ -269,3 +269,19 @@ Can see entry in phpMyAdmin
 </body>
 </html>
 ```
+New users being added successfully
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/d2fa9862-750b-4c7a-89d2-182b109722f5)
+
+<a target="_blank" href="https://icons8.com/icon/7837/trash">Trash</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
+🎉 Delete button working
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/9ddae139-c8dd-46ba-a2b1-a81883b44e26)
+🎉 updated successfully
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/986d4da6-27c8-4139-87ce-a7ad9d9ca4b1)
+
+:bug: Updating updates all names
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/aa12c06f-333b-449a-8ab8-da0e3113c9d9)
+
+
+
+
+
