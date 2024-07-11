@@ -284,6 +284,9 @@ New users being added successfully
 Data not rendering
 ![image](https://github.com/user-attachments/assets/adb99f21-dbd1-41bf-be18-adff06c0da8e)
 
+The table name was incorrect in the update function.
+Update form preloads now & updates name correctly
+![image](https://github.com/user-attachments/assets/9fa76345-40c1-48a3-ade5-206088aca325)
 
 
 
