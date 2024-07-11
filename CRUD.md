@@ -181,3 +181,10 @@ Changed root password to default password. Screen shows empty now.
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/1b6f4c41-bb73-43a4-868b-815ca451fdd4)
 Can see entry in phpMyAdmin
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/6ea98bc3-53f2-4c2b-b436-ce74109b8262)
+
+
+🎉 Logged in successfully
+![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/322eef73-af8a-474d-a751-535ce8c0738d)
+
+
+
