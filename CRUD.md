@@ -282,7 +282,7 @@ New users being added successfully
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/aa12c06f-333b-449a-8ab8-da0e3113c9d9)
 
 Data not rendering
-![image](https://github.com/user-attachments/assets/0a3d0b96-009a-4482-b0a4-849c2d0d0aa6)
+![image](https://github.com/user-attachments/assets/adb99f21-dbd1-41bf-be18-adff06c0da8e)
 
 
 
