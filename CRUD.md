@@ -186,5 +186,30 @@ Can see entry in phpMyAdmin
 🎉 Logged in successfully
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/322eef73-af8a-474d-a751-535ce8c0738d)
 
+```
+<?php
+        require('./connection.php');
+        if (isset($_POST['signUP_button'])) {
+            $name=$_POST['name'];
+            $lastName=$_POST['lastName'];
+            $email=$_POST['email'];
+            $password=$_POST['password'];
+            $confPassword=$_POST['confiPassword'];
+           if (!empty($_POST['name'])&& !empty($_POST['lastName'])&& !empty($_POST['email'])&&!empty($_POST['password'])) {
+            if ($password== $confPassword) {
+                $p=crud::conect()->prepare('INSERT INTO CRUDTables(name,lastName,email,pass) VALUES(:n,:l,:e,:p)');
+                $p->bindValue(':n', $name);
+                $p->bindValue(':l', $lastName);
+                $p->bindValue(':e', $email);
+                $p->bindValue(':p',$password);
+                $p->execute();
+                echo 'User added successfully!';
+            }else{
+                echo 'Password does not match!';
+            }
+           }
+        }
 
+    ?> 
+```
 
