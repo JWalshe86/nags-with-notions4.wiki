@@ -124,4 +124,4 @@ Removed blurry images
 
 ## Superuser ability to add images
 
-Going to try [insert images to MYSQL](https://youtu.be/1NiJcZrPHvA?si=pM5oZiJzXptH-XXT)
+Going to try [insert images to MYSQL](https://youtu.be/onu3w8kqASU?si=bAiZjMxPC4T37OR3)
