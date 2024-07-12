@@ -125,3 +125,16 @@ Removed blurry images
 ## Superuser ability to add images
 
 Going to try [insert images to MYSQL](https://youtu.be/onu3w8kqASU?si=bAiZjMxPC4T37OR3)
+
+Test for upload with upload.php works
+![image](https://github.com/user-attachments/assets/2a5330e1-6130-4e5b-84d3-3d9958f44321)
+
+![image](https://github.com/user-attachments/assets/3e7c8f12-2e71-4441-927a-c6448a55e95b)
+![image](https://github.com/user-attachments/assets/102b1b6c-5f7f-4029-b0f5-327ada23f940)
+
+![image](https://github.com/user-attachments/assets/98bffe8b-7ceb-4d30-9138-721d55f914a7)
+
+🎉 Image uploads successfully
+![image](https://github.com/user-attachments/assets/2319523e-15e0-44e0-a608-2e6b744e0478)
+
+
