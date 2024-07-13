@@ -137,4 +137,11 @@ Test for upload with upload.php works
 🎉 Image uploads successfully
 ![image](https://github.com/user-attachments/assets/2319523e-15e0-44e0-a608-2e6b744e0478)
 
+Created test_db
+![image](https://github.com/user-attachments/assets/11f8bd82-e5ce-41ad-aedb-8c5ebd29970d)
+Table
+![image](https://github.com/user-attachments/assets/ac1f4218-04af-4253-8e1c-51e095a4bcda)
+
+![image](https://github.com/user-attachments/assets/bd2e568c-3e60-4f2d-8d6d-60a285c78339)
+
 
