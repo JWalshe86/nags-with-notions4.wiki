@@ -170,3 +170,7 @@ Images uploading again:
 Changed root password to `Sunshine7!` and set password to `Sunshine7!` in db_conn.php
 Get this error
 ![image](https://github.com/user-attachments/assets/513f112c-1348-4c6e-8c46-abe9da3bef4e)
+I had the image table spelt incorrectly
+🎉 
+![image](https://github.com/user-attachments/assets/3fbc27a5-a5c1-4d87-8bc7-941e8efa4b88)
+
