@@ -321,4 +321,19 @@ mysqld_upgrade --upgrade=FORCE
 It then got this 
 ![image](https://github.com/user-attachments/assets/3748a29e-0c51-493b-bf02-8e48af86fb2d)
 
+Changed the binlog.index permissions & get this:
+![image](https://github.com/user-attachments/assets/c5815357-df29-4c00-8096-57f40aeeaf77)
 
+This error now:
+![image](https://github.com/user-attachments/assets/6cd6add5-1b6f-4d03-8538-379b4f944d5f)
+
+There's an ibdata1 in /var/lib/mysql && in /opt/lampp/var/mysql
+
+Get this error now:
+
+![image](https://github.com/user-attachments/assets/2c3722e6-7471-4f43-b8dc-dd5d355c60f4)
+
+changed server host from 'localhost' to 127.0.0.1 
+![image](https://github.com/user-attachments/assets/09960af9-9683-412b-b59c-b9e6e71bac3f)
+
+Used [remove mysql](https://askubuntu.com/questions/172514/how-do-i-uninstall-mysql) = i think I've a lampp version & a normal version and it's causing mix ups
