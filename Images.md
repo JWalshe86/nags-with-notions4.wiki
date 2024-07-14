@@ -167,4 +167,6 @@ Getting this error now:
 Images uploading again:
 ![image](https://github.com/user-attachments/assets/649411da-f7e8-4ebf-b041-1e60b0f3d135)
 
-
+Changed root password to `Sunshine7!` and set password to `Sunshine7!` in db_conn.php
+Get this error
+![image](https://github.com/user-attachments/assets/513f112c-1348-4c6e-8c46-abe9da3bef4e)
