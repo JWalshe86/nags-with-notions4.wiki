@@ -343,3 +343,5 @@ Installed new version of phpmyadmin - old tables not there
 
 🎉 Working again
 ![image](https://github.com/user-attachments/assets/372b4d32-1acb-46d7-b37b-9fd966ba195d)
+
+Needed to add update password to table & not just database to get it working again
