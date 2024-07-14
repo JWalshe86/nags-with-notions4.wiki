@@ -303,3 +303,7 @@ The table name was incorrect in the update function.
 Update form preloads now & updates name correctly
 ![image](https://github.com/user-attachments/assets/9fa76345-40c1-48a3-ade5-206088aca325)
 
+🐛 #1932 - Table 'CRUDsystem.CRUDTables' doesn't exist in engine
+
+![image](https://github.com/user-attachments/assets/697f68a4-8436-43dd-8bf3-373b546b7f02)
+
