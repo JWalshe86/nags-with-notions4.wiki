@@ -144,4 +144,8 @@ Table
 
 ![image](https://github.com/user-attachments/assets/bd2e568c-3e60-4f2d-8d6d-60a285c78339)
 
+🐛 Locked self out of phpmyadin: generated change password for root & couldn't recall password generated & uninstalled LAMPP
+
+
+
 
