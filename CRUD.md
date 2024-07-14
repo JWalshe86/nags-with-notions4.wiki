@@ -341,3 +341,5 @@ Used [remove mysql](https://askubuntu.com/questions/172514/how-do-i-uninstall-my
 Installed new version of phpmyadmin - old tables not there
 ![image](https://github.com/user-attachments/assets/69461107-3a58-4c3d-8b26-45a20692f6a7)
 
+🎉 Working again
+![image](https://github.com/user-attachments/assets/372b4d32-1acb-46d7-b37b-9fd966ba195d)
