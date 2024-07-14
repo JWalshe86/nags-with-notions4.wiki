@@ -149,5 +149,19 @@ Table
 Reinstalled XAMPP
 ![image](https://github.com/user-attachments/assets/fac57411-533a-4c2c-a9fd-8b7975d7bfb8)
 
+Back in:
+![image](https://github.com/user-attachments/assets/9e8e2586-f736-49b2-bbe7-30f9735aa9c8)
+
+DBs still there
+![image](https://github.com/user-attachments/assets/994e45a4-6439-427e-8cbf-5ba9e2b1a80e)
+
+🎉 Back working for CRUD
+![image](https://github.com/user-attachments/assets/42aa5e7e-79ed-4e72-bed3-cb07676b901d)
+
+Get root permissions error
+![image](https://github.com/user-attachments/assets/7766861d-4dea-41f9-a7e7-507a68514511)
+
+Getting this error now:
+![image](https://github.com/user-attachments/assets/1a1e9390-c260-4958-aacd-adbe4ef7195a)
 
 
