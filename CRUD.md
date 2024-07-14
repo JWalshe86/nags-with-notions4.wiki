@@ -337,3 +337,7 @@ changed server host from 'localhost' to 127.0.0.1
 ![image](https://github.com/user-attachments/assets/09960af9-9683-412b-b59c-b9e6e71bac3f)
 
 Used [remove mysql](https://askubuntu.com/questions/172514/how-do-i-uninstall-mysql) = i think I've a lampp version & a normal version and it's causing mix ups
+
+Installed new version of phpmyadmin - old tables not there
+![image](https://github.com/user-attachments/assets/69461107-3a58-4c3d-8b26-45a20692f6a7)
+
