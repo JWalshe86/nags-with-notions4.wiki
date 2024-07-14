@@ -67,7 +67,7 @@ I created a 'tests' folder in htdocs and this worked, so it's the symlink
 sudo chown johnwalshe:johnwalshe /opt/lampp/htdocs
 ```
 
-Changing the owner of the projects dir in the htdocs folder to 'johnwalshe' and in the 'httpd.conf' file changing the User from daemon to johnwalshe appeared to fix the issue 
+Changing the owner of the projects dir in the htdocs folder to 'johnwalshe' and in the 'etc/httpd.conf' file changing the User from daemon to johnwalshe appeared to fix the issue 
 
 ![image](https://github.com/user-attachments/assets/c11817bd-8a78-4a15-86d5-fee6b4793195)
 
