@@ -146,6 +146,8 @@ Table
 
 🐛 Locked self out of phpmyadin: generated change password for root & couldn't recall password generated & uninstalled LAMPP
 
+Reinstalled XAMPP
+![image](https://github.com/user-attachments/assets/fac57411-533a-4c2c-a9fd-8b7975d7bfb8)
 
 
 
