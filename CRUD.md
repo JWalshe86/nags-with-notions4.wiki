@@ -313,3 +313,12 @@ Get this error
 
 when running mysql_upgrade I get this
 ![image](https://github.com/user-attachments/assets/b8882bbe-dd2f-44d3-9034-f960770bc32d)
+
+As per this [mysql error upgrade](https://stackoverflow.com/questions/72829142/mysql-8-0-errors-how-to-run-mysql-upgrade) I ran
+```
+mysql_upgrade --upgrade=FORCE
+```
+It then got this 
+![image](https://github.com/user-attachments/assets/3748a29e-0c51-493b-bf02-8e48af86fb2d)
+
+
