@@ -64,7 +64,7 @@ I created a 'tests' folder in htdocs and this worked, so it's the symlink
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/64d42293-e8db-4933-b638-9ee670c3fc52)
 
 ```
-sudo chown johnwalshe:johnwalshe htdocs
+sudo chown johnwalshe:johnwalshe /opt/lampp/htdocs
 ```
 
 Changing the owner of the projects dir in the htdocs folder to 'johnwalshe' and in the 'httpd.conf' file changing the User from daemon to johnwalshe appeared to fix the issue 
