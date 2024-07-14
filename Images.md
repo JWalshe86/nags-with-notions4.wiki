@@ -164,4 +164,7 @@ Get root permissions error
 Getting this error now:
 ![image](https://github.com/user-attachments/assets/1a1e9390-c260-4958-aacd-adbe4ef7195a)
 
+Images uploading again:
+![image](https://github.com/user-attachments/assets/649411da-f7e8-4ebf-b041-1e60b0f3d135)
+
 
