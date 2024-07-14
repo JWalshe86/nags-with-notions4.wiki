@@ -307,3 +307,9 @@ Update form preloads now & updates name correctly
 
 ![image](https://github.com/user-attachments/assets/697f68a4-8436-43dd-8bf3-373b546b7f02)
 
+Attempting to delete CRUDsystem db
+Get this error
+![image](https://github.com/user-attachments/assets/0ea6ac21-15dd-451d-a467-e7c52cdd2df2)
+
+when running mysql_upgrade I get this
+![image](https://github.com/user-attachments/assets/b8882bbe-dd2f-44d3-9034-f960770bc32d)
