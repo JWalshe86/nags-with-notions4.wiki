@@ -72,4 +72,5 @@ if (!$conn) {
 ```
 password for root changed to = `Sunshine7!`
 
+![image](https://github.com/user-attachments/assets/37d0ae94-3367-417b-a9b0-2f5f8b9d5d18)
 
