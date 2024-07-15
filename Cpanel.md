@@ -42,4 +42,5 @@ Using this [medium article](https://app.zerossl.com/certificate/verify/cb644df16
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/4c2ef885-6c90-4f84-8915-e2fe77ec7303)
 
 ## Moving php/mysql to cpanel
+![image](https://github.com/user-attachments/assets/f6e4b2ed-2897-4318-b3a5-24796677330f)
 
