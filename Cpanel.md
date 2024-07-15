@@ -1,3 +1,5 @@
+# Serving On Cpanel
+
 To zip NWN4 & not include anything ending with .git
 
 ```
@@ -39,5 +41,5 @@ Using this [medium article](https://app.zerossl.com/certificate/verify/cb644df16
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/a88472db-b8b2-444b-a7f4-9d6e9980f63a)
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/4c2ef885-6c90-4f84-8915-e2fe77ec7303)
 
-
+## Moving php/mysql to cpanel
 
