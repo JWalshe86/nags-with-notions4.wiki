@@ -74,3 +74,9 @@ password for root changed to = `Sunshine7!`
 
 ![image](https://github.com/user-attachments/assets/37d0ae94-3367-417b-a9b0-2f5f8b9d5d18)
 
+Error no longer present for users.php
+![image](https://github.com/user-attachments/assets/36df808f-84e2-40c1-a384-c4918ace3d4f)
+
+view.php showing
+![image](https://github.com/user-attachments/assets/b5a38617-10eb-46e9-bb4c-8d5b0802cb71)
+
