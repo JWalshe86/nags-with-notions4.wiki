@@ -44,3 +44,32 @@ Using this [medium article](https://app.zerossl.com/certificate/verify/cb644df16
 ## Moving php/mysql to cpanel
 ![image](https://github.com/user-attachments/assets/f6e4b2ed-2897-4318-b3a5-24796677330f)
 
+![image](https://github.com/user-attachments/assets/2788578a-a5fb-4fcf-aadf-c8155932523a)
+password = 
+```
+Sunshine7!!
+```
+
+Database passed over to phpmyadmin
+![image](https://github.com/user-attachments/assets/eccffe10-e377-4244-9e15-bd19b71a3a00)
+
+Changes to cpanel conn_db.php
+```
+<?php  
+
+$sname = "localhost";
+$uname = "root";
+$password = "Sunshine7!!";
+
+$db_name = "ol5wws00_image_db";
+
+$conn = mysqli_connect($sname, $uname, $password, $db_name);
+
+if (!$conn) {
+	echo "Connection failed!";
+	exit();
+}
+```
+password for root changed to = `Sunshine7!`
+
+
