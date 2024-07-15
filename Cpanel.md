@@ -80,3 +80,6 @@ Error no longer present for users.php
 view.php showing
 ![image](https://github.com/user-attachments/assets/b5a38617-10eb-46e9-bb4c-8d5b0802cb71)
 
+🎉 
+Images upload on cpanel
+![image](https://github.com/user-attachments/assets/e85e4465-e12e-4b43-b155-90b24b679baf)
