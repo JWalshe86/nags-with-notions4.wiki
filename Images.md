@@ -122,7 +122,7 @@ Removed blurry images
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/a226babb-b1f0-4c8e-bd60-445cba41890c)
 
 
-## Superuser ability to add images
+## Insert images using mysql
 
 Going to try [insert images to MYSQL](https://youtu.be/onu3w8kqASU?si=bAiZjMxPC4T37OR3)
 
@@ -176,4 +176,4 @@ I had the image table spelt incorrectly
 
 ![image](https://github.com/user-attachments/assets/b7e3a547-81ad-4344-92b4-7a4377334a3a)
 
-
+## Superuser ability to add images
