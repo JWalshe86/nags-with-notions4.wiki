@@ -93,6 +93,8 @@ CRUD Working on authorisation
 
 Looks like I'll have to do something like this: [Moving site from root](https://support.cpanel.net/hc/en-us/articles/4408442754839-How-to-move-a-Wordpress-Site-out-of-the-document-root-without-changing-the-site-s-URL)
 
+### Creating a .htaccess file
+
 ```
 <IfModule mod_rewrite.c>
 RewriteEngine on
@@ -105,4 +107,6 @@ RewriteCond %{HTTP_HOST} ^(www.)?$domain.tld$
 RewriteRule ^(/)?$ $newfolder/index.php [L] 
 </IfModule>
 ```
+🎉 
+![image](https://github.com/user-attachments/assets/f895b9bf-67ed-417e-a974-8ecd2ff4828a)
 
