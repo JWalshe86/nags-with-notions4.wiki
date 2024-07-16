@@ -88,3 +88,10 @@ CRUD Working on authorisation
 🎉 
 ![image](https://github.com/user-attachments/assets/31fcdf2b-2d03-44d3-a214-a6d5071a6a62)
 
+🐛 Cpanel rendering upload.php on main page instead of index.html
+![image](https://github.com/user-attachments/assets/6f720582-b364-4753-92a7-c65f22c16932)
+
+Looks like I'll have to do something like this: [Moving site from root](https://support.cpanel.net/hc/en-us/articles/4408442754839-How-to-move-a-Wordpress-Site-out-of-the-document-root-without-changing-the-site-s-URL)
+
+
+
