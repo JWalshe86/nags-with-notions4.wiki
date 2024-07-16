@@ -110,3 +110,12 @@ RewriteRule ^(/)?$ $newfolder/index.php [L]
 🎉 
 ![image](https://github.com/user-attachments/assets/f895b9bf-67ed-417e-a974-8ecd2ff4828a)
 
+Using this I could access the xampp version of mysql
+```
+cd /opt/lampp
+```
+```
+./mysql -u root -p
+```
+password is `Sunshine7!!`
+
