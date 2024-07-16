@@ -162,3 +162,7 @@ cpanel works again with this - when change password have to re-assign user to db
 
     }
 ```
+Moved images table to crudsystem2 db
+![image](https://github.com/user-attachments/assets/1a15d38b-627b-458f-b9ac-cdadb7e2581e)
+
+
