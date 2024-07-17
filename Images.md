@@ -138,7 +138,6 @@ $db_name = "ol5wws00_image_db";
 
 /* The mysqli_connect() function establishes a connection with MySQL server and returns the connection as an object.
 */
-[when use PDO or mysqli_connect?](https://www.w3schools.com/php/php_mysql_connect.asp#:~:text=Should%20I%20Use%20MySQLi%20or,only%20work%20with%20MySQL%20databases.)
 $conn = mysqli_connect($sname, $uname, $password, $db_name);
 
 if (!$conn) {
@@ -146,6 +145,7 @@ if (!$conn) {
 	exit();
 }
 ```
+[when use PDO or mysqli_connect?](https://www.w3schools.com/php/php_mysql_connect.asp#:~:text=Should%20I%20Use%20MySQLi%20or,only%20work%20with%20MySQL%20databases.)
 
 Test for upload with upload.php works
 ![image](https://github.com/user-attachments/assets/2a5330e1-6130-4e5b-84d3-3d9958f44321)
