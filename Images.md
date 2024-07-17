@@ -138,7 +138,7 @@ $db_name = "ol5wws00_image_db";
 
 /* The mysqli_connect() function establishes a connection with MySQL server and returns the connection as an object.
 */
-
+[when use PDO or mysqli_connect?](https://www.w3schools.com/php/php_mysql_connect.asp#:~:text=Should%20I%20Use%20MySQLi%20or,only%20work%20with%20MySQL%20databases.)
 $conn = mysqli_connect($sname, $uname, $password, $db_name);
 
 if (!$conn) {
