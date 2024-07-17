@@ -136,6 +136,9 @@ $password = "Sunshine7!";
 
 $db_name = "ol5wws00_image_db";
 
+/* The mysqli_connect() function establishes a connection with MySQL server and returns the connection as an object.
+*/
+
 $conn = mysqli_connect($sname, $uname, $password, $db_name);
 
 if (!$conn) {
