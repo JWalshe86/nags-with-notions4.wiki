@@ -201,4 +201,5 @@ I had the image table spelt incorrectly
 
 [PDO to mysqli_connect](https://stackoverflow.com/questions/65142323/how-to-convert-mysql-code-into-pdo-statement)
 
+### [Upload images using PDO](https://youtu.be/suwSV1EIerk?si=42iVut3_dVebWYkq)
 
