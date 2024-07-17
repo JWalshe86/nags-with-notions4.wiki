@@ -245,3 +245,23 @@ while($data=$select->fetch()){
 
 only uploading one image & select.php doesn't work
 
+Images upload 
+![image](https://github.com/user-attachments/assets/117769b3-e2c9-40a5-9bd2-aca6cea9f84e)#
+Only upload with: 
+```
+<?php
+
+try{
+$con = new PDO ("mysql:host=localhost;dbname=imageupload","root",""); 
+$con->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+echo "connected";
+}
+catch(PDOException $e)
+{
+echo "error:".$e->getMessage(); 
+}
+
+?>
+```
+
+
