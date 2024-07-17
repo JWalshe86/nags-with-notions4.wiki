@@ -385,3 +385,15 @@ Installed new version of phpmyadmin - old tables not there
 ![image](https://github.com/user-attachments/assets/372b4d32-1acb-46d7-b37b-9fd966ba195d)
 
 Needed to add update password to table & not just database to get it working again
+
+Added image table to crud db
+![image](https://github.com/user-attachments/assets/71ba3de5-36d3-4fd7-9a6c-c5c1a7c7fd7f)
+
+Set upload.php & view.php to connection.php
+Images uploading to 'uploads' folder
+![image](https://github.com/user-attachments/assets/f04bd9e8-f7c0-40d0-8623-989a3aa5c210)
+But not showing in views.php
+
+
+
+
