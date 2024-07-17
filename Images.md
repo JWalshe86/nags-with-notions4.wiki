@@ -197,7 +197,7 @@ I had the image table spelt incorrectly
 
 ![image](https://github.com/user-attachments/assets/b7e3a547-81ad-4344-92b4-7a4377334a3a)
 
-## Superuser ability to add images
+## connect & query mysql
 
 [PDO to mysqli_connect](https://stackoverflow.com/questions/65142323/how-to-convert-mysql-code-into-pdo-statement)
 
@@ -267,4 +267,26 @@ Both tables work in same db
 🎉 
 ![image](https://github.com/user-attachments/assets/cc47f374-923a-41e3-9c02-2b8115aafe01)
 
+## Superuser ability to add images
 
+This code selects only passwords with the value 'test'
+```
+<?php
+        require('./connection.php');
+            $p=crud::Selectdata();
+            if (isset($_GET['id'])) {
+                $id=$_GET['id'];
+                $e=crud::delete($id);
+            }
+            if (count( $p)>0) {
+                for ($i=0; $i < count( $p); $i++) { 
+                        if ($value == 'test'){
+                        echo '<td>'.$value.'</td>';
+                          }
+                   echo '<tr>';
+                   foreach ( $p[$i] as $key => $value) {
+                    }
+                    ?>
+
+                    <?php
+```
