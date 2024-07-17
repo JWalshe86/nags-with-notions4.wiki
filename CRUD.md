@@ -156,20 +156,56 @@ Created CRUDsystem database
 PHP to connect to mysql
 ```
 <?php
-     class crud{
-	public static function conect()
+
+    class crud{
+/* The static keyword is used to declare properties and methods of a class as static. Static properties and methods can be used without creating an instance of the class. You don't need to instantiate the class with 'new'. Use when inheritance isn't required.*/
+        public static function connect()
+        {
+           try {
+ /* The new keyword is used to create an object from a class. PDO (PHP Data Objects) is a built in PHP class used to make it easier
+to interact with a database. With PDO you can issue queries or fetch data using the same functions on different databases */
+		   $con=new PDO('mysql:localhost=host; dbname=ol5wws00_crudsystem2','root','Sunshine7!');
+		   return $con;
+/*
+The PHP PDOException is a runtime exception that occurs when something goes wrong while using the PDO (PHP Data Objects) class or its related extensions.  */
+           } catch (PDOException $error1) 
+                echo 'Something went wrong, with you connection!'.$error1->getMessage();
+           }catch (Exception $error2){
+                 echo 'Generic error!'.$error2->getMessage();
+           }
+        }
+	public static function Selectdata()
 	{
-		try{
-		$con=new PDO('mysql:localhost:host; dbname=crudsystem', 'root','');
-		return $con;
-		} catch (PDOException $error1){
-                    echo 'Something went wrong, it was not possible to connect you to the database'.$error1->getMessage();
-		}catch (Exception $error2){
-		   echo 'Generic error|'.$error2->getMessage();
-		}
+/* An array is used so multiple values can be stored here in the one variable */
+	    $data=array();
+/*
+the double colon, is a token that allows access to a constant, static property, or static method of a class or one of its parents.
+'prepare' is a feature used to execute the same (or similar) SQL statements repeatedly with high efficiency.
+*/
+            $p=crud::connect()->prepare('SELECT * FROM crudtable');	
+	    $p->execute();
+	    $data=$p->fetchAll(PDO::FETCH_ASSOC);
+	    return $data;
 	}
-     
-     }
+	public static function delete($id)
+	{
+	    $p=crud::connect()->prepare('DELETE FROM crudtable WHERE id=:id');
+	    $p->bindValue(':id',$id);
+	    $p->execute();
+	
+	}
+        public static function userDataPerId($id)
+{
+    $data=array();
+    $p=crud::connect()->prepare('SELECT * FROM crudtable WHERE id=:id');
+/* bindValue is used as a safety feature for placeholders when using prepare */
+    $p->bindValue(':id',$id);
+    $p->execute();
+   $data=$p->fetch(PDO::FETCH_ASSOC);
+   return $data;
+}
+
+    }
 
 ?>
 ```
