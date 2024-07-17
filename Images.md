@@ -263,5 +263,8 @@ echo "error:".$e->getMessage();
 
 ?>
 ```
+Both tables work in same db
+🎉 
+![image](https://github.com/user-attachments/assets/cc47f374-923a-41e3-9c02-2b8115aafe01)
 
 
