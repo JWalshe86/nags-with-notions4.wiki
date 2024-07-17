@@ -213,3 +213,11 @@ I think it fails because mysqli_query doesn't work on PDO which connection.db us
 
 ### [Upload images using PDO](https://youtu.be/suwSV1EIerk?si=42iVut3_dVebWYkq)
 
+```
+CREATE TABLE `users` (
+`id` INT( 5 ) NOT NULL AUTO_INCREMENT PRIMARY KEY ,
+`image` VARCHAR( 25 ) NOT NULL
+)
+```
+
+Image uploaded successfully to uploads file
