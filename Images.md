@@ -201,5 +201,15 @@ I had the image table spelt incorrectly
 
 [PDO to mysqli_connect](https://stackoverflow.com/questions/65142323/how-to-convert-mysql-code-into-pdo-statement)
 
+Set upload.php & view.php to connection.php
+Images uploading to 'uploads' folder
+![image](https://github.com/user-attachments/assets/f04bd9e8-f7c0-40d0-8623-989a3aa5c210)
+But not showing in views.php
+
+When upload.php includes the db_conn db it redirects to views.php but this doesn't happen when using connection.php. 
+I think this part is failing
+![image](https://github.com/user-attachments/assets/3ada487f-704a-4b4e-96ed-562f9fceda3a)
+I think it fails because mysqli_query doesn't work on PDO which connection.db uses
+
 ### [Upload images using PDO](https://youtu.be/suwSV1EIerk?si=42iVut3_dVebWYkq)
 
