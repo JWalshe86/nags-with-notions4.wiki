@@ -163,7 +163,9 @@ PHP to connect to mysql
         {
            try {
  /* The new keyword is used to create an object from a class. PDO (PHP Data Objects) is a built in PHP class used to make it easier
-to interact with a database. With PDO you can issue queries or fetch data using the same functions on different databases */
+to interact with a database. With PDO you can issue queries or fetch data using the same functions on different databases
+[when use PDO or mysqli_connect?](https://www.w3schools.com/php/php_mysql_connect.asp#:~:text=Should%20I%20Use%20MySQLi%20or,only%20work%20with%20MySQL%20databases.)
+ */
 		   $con=new PDO('mysql:localhost=host; dbname=ol5wws00_crudsystem2','root','Sunshine7!');
 		   return $con;
 /*
