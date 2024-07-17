@@ -243,5 +243,5 @@ while($data=$select->fetch()){
 <a href="index.php">Add new image</a>
 ```
 
-
+only uploading one image & select.php doesn't work
 
