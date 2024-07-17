@@ -280,13 +280,11 @@ This code selects only passwords with the value 'test'
             }
             if (count( $p)>0) {
                 for ($i=0; $i < count( $p); $i++) { 
+                   echo '<tr>';
+                   foreach ( $p[$i] as $key => $value) {
                         if ($value == 'test'){
                         echo '<td>'.$value.'</td>';
                           }
-                   echo '<tr>';
-                   foreach ( $p[$i] as $key => $value) {
                     }
                     ?>
-
-                    <?php
 ```
