@@ -198,3 +198,7 @@ I had the image table spelt incorrectly
 ![image](https://github.com/user-attachments/assets/b7e3a547-81ad-4344-92b4-7a4377334a3a)
 
 ## Superuser ability to add images
+
+[PDO to mysqli_connect](https://stackoverflow.com/questions/65142323/how-to-convert-mysql-code-into-pdo-statement)
+
+
