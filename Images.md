@@ -32,7 +32,7 @@ Using Card Decks:
   </div>
 </div>
 ```
-### Using img-respsonive class
+### Using img-responsiveness class
 
 Took this code from [stackoverflow_answer](https://stackoverflow.com/questions/16466240/adjusting-and-image-size-to-fit-a-div-with-bootstrap):
 
@@ -125,6 +125,24 @@ Removed blurry images
 ## Insert images using mysql
 
 Going to try [insert images to MYSQL](https://youtu.be/onu3w8kqASU?si=bAiZjMxPC4T37OR3)
+
+This is the db_conn.php code: 
+```
+<?php  
+
+$sname = "localhost";
+$uname = "root";
+$password = "Sunshine7!";
+
+$db_name = "ol5wws00_image_db";
+
+$conn = mysqli_connect($sname, $uname, $password, $db_name);
+
+if (!$conn) {
+	echo "Connection failed!";
+	exit();
+}
+```
 
 Test for upload with upload.php works
 ![image](https://github.com/user-attachments/assets/2a5330e1-6130-4e5b-84d3-3d9958f44321)
