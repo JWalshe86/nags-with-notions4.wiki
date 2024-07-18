@@ -288,3 +288,4 @@ This code selects only passwords with the value 'test'
                     }
                     ?>
 ```
+may look into [checking if user is logged in](https://stackoverflow.com/questions/1545357/how-can-i-check-if-a-user-is-logged-in-in-php)
