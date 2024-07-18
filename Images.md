@@ -292,3 +292,4 @@ may look into [checking if user is logged in](https://stackoverflow.com/question
 🎉 Session login messaged displayed
 ![image](https://github.com/user-attachments/assets/a10bacf0-b36f-4efe-8afb-dcef16b491ae)
 closed sessiong using `google chromes - inspect - application - cookies - https://localhost - phpSESSID - delete`
+![image](https://github.com/user-attachments/assets/f43e346c-87b4-448a-86a5-0eaf7eb35bb1)
