@@ -289,3 +289,5 @@ This code selects only passwords with the value 'test'
                     ?>
 ```
 may look into [checking if user is logged in](https://stackoverflow.com/questions/1545357/how-can-i-check-if-a-user-is-logged-in-in-php)
+🎉 Session login messaged displayed
+![image](https://github.com/user-attachments/assets/a10bacf0-b36f-4efe-8afb-dcef16b491ae)
