@@ -293,3 +293,22 @@ may look into [checking if user is logged in](https://stackoverflow.com/question
 ![image](https://github.com/user-attachments/assets/a10bacf0-b36f-4efe-8afb-dcef16b491ae)
 closed sessiong using `google chromes - inspect - application - cookies - https://localhost - phpSESSID - delete`
 ![image](https://github.com/user-attachments/assets/f43e346c-87b4-448a-86a5-0eaf7eb35bb1)
+
+Used [How to add a href link in php](https://medium.com/@brajagopal.tripathi/how-to-add-a-href-link-in-php-bc1fe3501fa6)
+
+```
+$url = "https://www.google.com/";
+
+```
+
+
+```
+echo "<a href='$url'>Google</a>";
+```
+This produces html output 
+
+![image](https://github.com/user-attachments/assets/c1e8d3b0-e072-4f05-a74e-6c3b2b6e547e)
+
+
+
+
