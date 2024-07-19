@@ -309,6 +309,18 @@ This produces html output
 
 ![image](https://github.com/user-attachments/assets/c1e8d3b0-e072-4f05-a74e-6c3b2b6e547e)
 
+### Image gallery with mysqli
+
+Going to make [image gallery using mysqli](https://youtu.be/J8VFDySPVWk?si=ZMNuWzGtdt0FdINP) instead- shows had to create dynamic images with bootstrap
+
+All CDNS appear to work in index.html
+
+Modal presents on screen
+
+![image](https://github.com/user-attachments/assets/abcebaa8-9170-4c3b-94d3-2bd32c54a4d4)
+
+Connected successfully
+![image](https://github.com/user-attachments/assets/d607e6d6-b535-4135-9032-a3e297058fa0)
 
 
 
