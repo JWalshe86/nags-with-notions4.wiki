@@ -322,5 +322,9 @@ Modal presents on screen
 Connected successfully
 ![image](https://github.com/user-attachments/assets/d607e6d6-b535-4135-9032-a3e297058fa0)
 
+Converter function works on chrome but not microsoft internet
+![image](https://github.com/user-attachments/assets/fec098ff-0d1f-4392-b5ed-488a7fec05e0)
+Gives a chrome extension invalid error
+![image](https://github.com/user-attachments/assets/28f4530c-808f-471f-a5d9-3c12cddd3872)
 
 
