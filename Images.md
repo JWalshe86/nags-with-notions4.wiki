@@ -365,3 +365,9 @@ Array data associated to image displays
 
 
 ![image](https://github.com/user-attachments/assets/d3c8598a-05a7-436c-a5f5-d53a1158161d)
+
+Progress bar working
+![image](https://github.com/user-attachments/assets/804fe826-59ad-4825-9817-7712ad14ea63)
+
+Ajax testing successfull
+![image](https://github.com/user-attachments/assets/af678ee0-2062-4010-86d5-89e22162cde5)
