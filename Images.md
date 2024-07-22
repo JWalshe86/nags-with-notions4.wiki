@@ -326,5 +326,42 @@ Converter function works on chrome but not microsoft internet
 ![image](https://github.com/user-attachments/assets/fec098ff-0d1f-4392-b5ed-488a7fec05e0)
 Gives a chrome extension invalid error
 ![image](https://github.com/user-attachments/assets/28f4530c-808f-471f-a5d9-3c12cddd3872)
+```
+$(function() {
+ 
+      // Validate image in client side
+      $("#image_upload").change(function (e) {
+         let file_ext = $(this).val().split(".").pop().toLowerCase();
+         let allowed_ext = ["jpg", "jpeg", "png"];
+         let file_size = this.files[0].size;
+ 
+         if(allowed_ext.includes(file_ext)){
+            if(file_size <= 1000000){
+              let url = window.URL.createObjectURL(this.files[0]);
+              $("#preview_image").html(`<img src="${url}" class="img-fluid img-thumbnail">`);
+           }
+
+        }
+     });
+ });               
+```
 
 
+Image preview working
+![image](https://github.com/user-attachments/assets/02279935-01ce-454d-b174-b3bc8139cc14)
+
+Image size too big working & upload button disabled
+![image](https://github.com/user-attachments/assets/a9f4c217-d00a-450e-9e9e-3f61ffa3274c)
+
+Error message for incorrect img types working
+![image](https://github.com/user-attachments/assets/e8ca06b6-e1b4-41cc-a781-76fb691988ba)
+
+Array data associated to image displays
+![image](https://github.com/user-attachments/assets/50bea384-e549-4f80-9881-33528d7de756)
+
+🎉 Images uploading to db & uploads folder
+![image](https://github.com/user-attachments/assets/425be780-2258-45c0-857b-f3d59dca3b89)
+![image](https://github.com/user-attachments/assets/61b255e7-1d2b-4771-8892-1d3c2b74a51c)
+
+
+![image](https://github.com/user-attachments/assets/d3c8598a-05a7-436c-a5f5-d53a1158161d)
