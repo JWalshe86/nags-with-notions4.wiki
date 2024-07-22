@@ -393,4 +393,9 @@ Modal pops up with image on click
 Change image modal presents
 ![image](https://github.com/user-attachments/assets/319dd3c3-dbc6-4af2-994b-480c75e880be)
 
+Ajax response for edit image data successful
+![image](https://github.com/user-attachments/assets/d783c38f-311c-4aac-ae72-0c6d15da3999)
+
+Previous values on edit present
+![image](https://github.com/user-attachments/assets/cb8e19f2-a48a-4fd9-80bf-67b91279ea9f)
 
