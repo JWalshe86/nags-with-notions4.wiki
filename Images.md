@@ -399,3 +399,6 @@ Ajax response for edit image data successful
 Previous values on edit present
 ![image](https://github.com/user-attachments/assets/cb8e19f2-a48a-4fd9-80bf-67b91279ea9f)
 
+Change images array displaying - old & new img data
+![image](https://github.com/user-attachments/assets/802f443e-fdec-4959-a90e-37ca156ad769)
+
