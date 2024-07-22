@@ -371,3 +371,26 @@ Progress bar working
 
 Ajax testing successfull
 ![image](https://github.com/user-attachments/assets/af678ee0-2062-4010-86d5-89e22162cde5)
+
+fetch_all_images function gathering all the images data 
+![image](https://github.com/user-attachments/assets/b5e6c66e-50d0-4ad1-828a-f3b33f4a2879)
+
+wrapped image output in html
+![image](https://github.com/user-attachments/assets/22ced80f-fa69-49c4-8852-dd8bb7d07c00)
+
+All images uploading successfully
+![image](https://github.com/user-attachments/assets/baff68f3-4e71-4607-89bd-46f042ebe319)
+
+Modal presents
+![image](https://github.com/user-attachments/assets/589400bf-8057-4aad-b0f2-cced0a028ad5)
+
+Image object info shows on click
+![image](https://github.com/user-attachments/assets/624bb080-b85e-4876-8877-b2660a4c92a5)
+
+Modal pops up with image on click
+![image](https://github.com/user-attachments/assets/1f87b3fe-1853-478f-a807-4c41de49a1f6)
+
+Change image modal presents
+![image](https://github.com/user-attachments/assets/319dd3c3-dbc6-4af2-994b-480c75e880be)
+
+
