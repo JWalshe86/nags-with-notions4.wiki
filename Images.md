@@ -409,21 +409,21 @@ Image updated successfully
 ```
 // Remove image ajax request
 	
-	$("remove_image").click(function (e){
+	$(".remove_image").click(function (e){
           e.preventDefault();
 	  let id = $(this).attr('data-id');
           let img_url = $("#set_image").attr("src");
 	  $.ajax({
             url: 'action.php',
             method: 'post',
-            data: { id:id img_url:img_url, remove_image:1 },
+            data: { id:id, img_url:img_url, remove_image:1 },
             success:function(response){
 	      image_modal.hide();
 	      fetchAllImages();
 	      $("#delete_image_alert").html(response);
-	    }
-	  })
-	}
+	    },
+	  });
+	});
 ```
 
 ```
@@ -441,6 +441,22 @@ Image updated successfully
 
    }  
 ```
+```
+In Database.php
+// Delete image method
+  public function removeImage($id){
+    $sql = 'DELETE FROM gallery WHERE id = :id';
+    $stmt = $this->conn->prepare($sql);
+    $stmt->execute(['id' => $id]);
+    return true;
+  }
+  }
+```
+
+
+🎉 Image deleted successfully
+![image](https://github.com/user-attachments/assets/11b383ed-50e3-4d0b-b81c-2cb86c91ca41)
+
 
 
 
