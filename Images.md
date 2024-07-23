@@ -457,6 +457,6 @@ In Database.php
 🎉 Image deleted successfully
 ![image](https://github.com/user-attachments/assets/11b383ed-50e3-4d0b-b81c-2cb86c91ca41)
 
-
+🎉 Image crud functionality working on deployed cpanel site
 
 
