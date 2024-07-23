@@ -402,3 +402,45 @@ Previous values on edit present
 Change images array displaying - old & new img data
 ![image](https://github.com/user-attachments/assets/802f443e-fdec-4959-a90e-37ca156ad769)
 
+🎉 
+Image updated successfully
+![image](https://github.com/user-attachments/assets/b5c8f79a-b3dc-4205-94c1-3b6b9f8f012d)
+
+```
+// Remove image ajax request
+	
+	$("remove_image").click(function (e){
+          e.preventDefault();
+	  let id = $(this).attr('data-id');
+          let img_url = $("#set_image").attr("src");
+	  $.ajax({
+            url: 'action.php',
+            method: 'post',
+            data: { id:id img_url:img_url, remove_image:1 },
+            success:function(response){
+	      image_modal.hide();
+	      fetchAllImages();
+	      $("#delete_image_alert").html(response);
+	    }
+	  })
+	}
+```
+
+```
+// Handle remove image ajax request
+   if(isset($_POST['remove_image'])){
+     $id = $_POST['id'];
+     $img_url = $_POST['img_url'];
+
+     if($db->removeImage($id)){
+       unlink($img_url);
+       echo $util->showMessage('success','Image deleted successfully!')
+     }else{
+        echo $util->showMessage('danger', 'Something went wrong!');
+     }
+
+   }  
+```
+
+
+
