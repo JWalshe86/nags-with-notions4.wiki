@@ -434,7 +434,7 @@ Image updated successfully
 
      if($db->removeImage($id)){
        unlink($img_url);
-       echo $util->showMessage('success','Image deleted successfully!')
+       echo $util->showMessage('success','Image deleted successfully!');
      }else{
         echo $util->showMessage('danger', 'Something went wrong!');
      }
