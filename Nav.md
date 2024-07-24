@@ -38,3 +38,5 @@ nav code
     </ul>
 </nav>
 ```
+With the 3 cdn's & this basic nav code the nav toggle dropdown works in a php file
+![image](https://github.com/user-attachments/assets/4ec1c117-1109-4fc0-ad99-85eee9b67248)
