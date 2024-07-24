@@ -2,12 +2,19 @@ Both drop-downs not working
 
 Added these two lines to index.html and the dropdowns work again
 ```
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>                                                             
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<!-- Bootstrap toggle dropdown depends on this -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
 ```
-Commented out the dropdowns. Only need Menu & Events links for now.
+
 ```
-<div class="navbar navbar-default" role="navigation">
+<!-- Bootstrap toggle dropdown is dependent on this jquery link -->
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+```
+
+nav code
+```
+<<nav class="navbar navbar-default" role="navigation">
   <!-- Brand and toggle get grouped for better mobile display -->
   <div class="navbar-header">
     <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
@@ -23,33 +30,7 @@ Commented out the dropdowns. Only need Menu & Events links for now.
   <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
     <ul class="nav navbar-nav">
       <li class="active"><a href="#">Menu</a></li>
-      <li><a href="#">Events</a></li>
-      <!-- <li class="dropdown"> -->
-      <!--   <a href="#" class="dropdown-toggle" data-toggle="dropdown">Dropdown <b class="caret"></b></a> -->
-      <!--   <ul class="dropdown-menu"> -->
-      <!--     <li><a href="#">Action</a></li> -->
-      <!--     <li><a href="#">Another action</a></li> -->
-      <!--     <li><a href="#">Something else here</a></li> -->
-      <!--     <li class="divider"></li> -->
-      <!--     <li><a href="#">Separated link</a></li> -->
-      <!--     <li class="divider"></li> -->
-      <!--     <li><a href="#">One more separated link</a></li> -->
-      <!--   </ul> -->
-      <!-- </li> -->
-    <!-- </ul> -->
-    <!-- <ul class="nav navbar-nav navbar-right"> -->
-      <!-- <li><a href="#">Link</a></li> -->
-      <!-- <li class="dropdown"> -->
-        <!-- <a href="#" class="dropdown-toggle" data-toggle="dropdown">Dropdown <b class="caret"></b></a> -->
-        <!-- <ul class="dropdown-menu"> -->
-        <!--   <li><a href="#">Action</a></li> -->
-        <!--   <li><a href="#">Another action</a></li> -->
-        <!--   <li><a href="#">Something else here</a></li> -->
-        <!--   <li class="divider"></li> -->
-        <!--   <li><a href="#">Separated link</a></li> -->
-        <!-- </ul> -->
-      <!-- </li> -->
+      <li><a href="php/index.php">Gallery</a></li>
     </ul>
-  <!-- </div><!-1- /.navbar-collapse -1-> -->
 </nav>
 ```
