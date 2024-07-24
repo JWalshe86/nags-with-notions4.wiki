@@ -294,6 +294,27 @@ may look into [checking if user is logged in](https://stackoverflow.com/question
 closed sessiong using `google chromes - inspect - application - cookies - https://localhost - phpSESSID - delete`
 ![image](https://github.com/user-attachments/assets/f43e346c-87b4-448a-86a5-0eaf7eb35bb1)
 
+```
+<?php
+session_start();
+
+          if (isset($_SESSION['loggedin']) && $_SESSION['loggedin'] == true) {
+               echo "Welcome to the member's area, " . htmlspecialchars($_SESSION['name']) . "!";
+          } else {
+              echo "Please log in first to see this page.";
+               }
+      $url = "index.php";
+      echo "<a href='$url'>Add new Image</a>";
+    ?>
+```
+
+🎉 got upload image btn working in php code using echo to print out html
+![image](https://github.com/user-attachments/assets/2f7f4f0a-e5ed-43b9-b8ea-70b62f5da1e1)
+
+![image](https://github.com/user-attachments/assets/248ff4b9-d987-444d-a27f-caa43dd3fa2c)
+
+
+
 Used [How to add a href link in php](https://medium.com/@brajagopal.tripathi/how-to-add-a-href-link-in-php-bc1fe3501fa6)
 
 ```
