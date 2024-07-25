@@ -17,3 +17,9 @@ Needed to use this [to enable & use paragraph](https://it.umn.edu/services-techn
 Installed bootstrap 5 theme Bootstrap5 3.0.13
 
 ![image](https://github.com/user-attachments/assets/114ba162-3d52-43b4-8e8d-f8dcf840c408)
+
+Need to remove these:
+![image](https://github.com/user-attachments/assets/3a08d912-e448-428a-9117-45a3a1fa7720)
+
+The below worked
+[how to remove the label from over image](https://www.inmotionhosting.com/support/edu/drupal/remove-label-field/#:~:text=After%20locating%20your%20desired%20content,Save%20button%20at%20the%20bottom.)
