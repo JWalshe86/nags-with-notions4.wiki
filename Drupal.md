@@ -23,3 +23,29 @@ Need to remove these:
 
 The below worked
 [how to remove the label from over image](https://www.inmotionhosting.com/support/edu/drupal/remove-label-field/#:~:text=After%20locating%20your%20desired%20content,Save%20button%20at%20the%20bottom.)
+
+### Connecting drupal local to cpanel
+
+[How to install composer](https://shaonmajumder.medium.com/how-to-install-composer-on-ubuntu-22-04-a12b07fddecd)
+
+```
+sudo apt install php-cli unzip
+```
+![image](https://github.com/user-attachments/assets/4abd7577-0e09-4075-a8cb-46d22a2ff37b)
+
+![image](https://github.com/user-attachments/assets/bfd5eca3-3f2e-4ed5-8b1d-43a6ab92b901)
+
+```
+composer create-project drupal/recommended-project nags-with-notions4
+```
+![image](https://github.com/user-attachments/assets/8c2839dc-45bc-405a-9e18-bf3173558ee7)
+
+
+
+
+
+
+
+
+
+
