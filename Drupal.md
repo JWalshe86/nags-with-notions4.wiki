@@ -40,13 +40,13 @@ composer create-project drupal/recommended-project nags-with-notions4
 ```
 ![image](https://github.com/user-attachments/assets/8c2839dc-45bc-405a-9e18-bf3173558ee7)
 
-Put this config into default.settings.php found in web/sites/default
+Put this config settings.php found in web/sites/default
 ```
   $databases['default']['default'] = [
     'database' => 'ol5wws00_crudsystem2',
     'username' => 'root',
     'password' => 'Sunshine7!',
-    'host' => 'localhost',
+    'host' => '127.0.0.1',
     'port' => '3306',
     'driver' => 'mysql',
     'prefix' => '',
@@ -81,6 +81,39 @@ Drush installed using lando
 ![image](https://github.com/user-attachments/assets/301cc1d4-cc6b-4972-8dd0-cf568bfc006f)
 
 ****Uninstall all these & will try docker route
+
+🎉 Moved drupal created site to htdocs & setup rendered
+![image](https://github.com/user-attachments/assets/b3530c5b-5cdb-44ab-b2fa-8a65594c8c8b)
+
+![image](https://github.com/user-attachments/assets/fa905369-b456-4d74-a720-e72f964f4a9d)
+
+![image](https://github.com/user-attachments/assets/5a3bf9df-f451-486b-983e-852a2abc8b0f)
+
+Drupal tables added to phpmyadmin
+![image](https://github.com/user-attachments/assets/edac859b-4dca-432d-b12e-bdc10371613c)
+
+## Transfer sql db from cpanel site
+
+Exported the cpanel related db
+![image](https://github.com/user-attachments/assets/793e2adc-1696-4a51-8a5f-776cb77f2a89)
+
+🐛 drush cr fails 
+```
+No such file or directory [Tip: Drupal was attempting to connect to the database server via a socket, but the socket file could not be found. A Unix socket file is used if you do not specify a host name or if you specify the spe
+  cial host name localhost. To connect via TPC/IP use an IP address (127.0.0.1 for IPv4) instead of "localhost". This message normally means that there is no MySQL server running on the system or that you are using an incorrect Unix socket file name whe
+  n trying to connect to the server.]
+```
+
+🐛 Locked out of phpmyadmin
+
+![image](https://github.com/user-attachments/assets/0bf50407-d866-4782-94ed-54397a955400)
+
+
+
+
+
+
+
 
 
 
