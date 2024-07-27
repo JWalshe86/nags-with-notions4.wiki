@@ -136,11 +136,18 @@ CREATE USER 'drupal'@'127.0.0.1' IDENTIFIED BY 'drupal';
 
 Going to purge xampp & not use root as user for dbs going forward. 
 
+Actually got back in by changing the opt/lampp/phpmyadmin/config.inc.php
+![image](https://github.com/user-attachments/assets/6c96ea17-0fd6-4795-8841-fa1685321026)
 
 
+![image](https://github.com/user-attachments/assets/048c768e-a8f7-4df1-a0d2-c87fbff07841)
 
-
-
+🐛 
+```
+The phpMyAdmin configuration storage is not completely configured, some extended features have been deactivated. [Find out why](http://localhost/phpmyadmin/index.php?route=/check-relations).
+Or alternatively go to 'Operations' tab of any database to set it up there.
+```
+I had uncommented server extension options in config.inc.php yesterday. I didn't comment them back. Commenting them back removed the errors.
 
 
 
