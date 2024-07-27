@@ -108,8 +108,33 @@ No such file or directory [Tip: Drupal was attempting to connect to the database
 
 ![image](https://github.com/user-attachments/assets/0bf50407-d866-4782-94ed-54397a955400)
 
+Went to opt/lammp bin & now back in as root user to lampp mysql 
+password `Sunshine7!`
+![image](https://github.com/user-attachments/assets/a5006159-3f3a-4e39-a352-8c21b35c013a)
+Databases are different to phpmyadmin
+![image](https://github.com/user-attachments/assets/0d27a4a0-f868-48ca-ab65-3ee73d96cd6f)
+Entered the lando docker mysql container. 
+Used 
+```
+mysql -u root
+```
+DB's in here not same as phpmyadmin either. Drupal 10 is here though.
+![image](https://github.com/user-attachments/assets/beb95309-d0dd-4479-9646-397e70ac0589)
 
+** So I've 3 mysql setups. The one for nwn4 local has locked out after importing a db from the cpanel mysql db **
 
+The dbname doesn't match drupal v drupal10
+```
+lando drush status
+```
+![image](https://github.com/user-attachments/assets/c5c5725e-0991-4b4e-a6bb-51dcadf92c2b)
+
+Created drupal db
+```
+CREATE USER 'drupal'@'127.0.0.1' IDENTIFIED BY 'drupal'; 
+```
+
+Going to purge xampp & not use root as user for dbs going forward. 
 
 
 
