@@ -167,7 +167,7 @@ Nothing running on port 3306 now
 
 Uninstall xampp & will go again tomorrow
 
-
+[Re-installed xampp & found reason why it may get blocked](https://github.com/JWalshe86/dotfiles_github/wiki/Xampp#install-xampp)
 
 
 
