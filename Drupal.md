@@ -149,6 +149,24 @@ Or alternatively go to 'Operations' tab of any database to set it up there.
 ```
 I had uncommented server extension options in config.inc.php yesterday. I didn't comment them back. Commenting them back removed the errors.
 
+Found the PID for what's running on port 3306 using
+```
+sudo netstat -tulpn 
+```
+Then found where it's running from using
+```
+sudo ls -l /proc/<pid>/exe
+```
+It's usr/sbin/mysqld
+
+Used 
+```
+sudo kill -9 <pid>
+```
+Nothing running on port 3306 now
+
+Uninstall xampp & will go again tomorrow
+
 
 
 
