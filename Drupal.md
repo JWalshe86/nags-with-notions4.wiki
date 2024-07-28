@@ -205,6 +205,97 @@ Created drupal db & password is drupal
 
 ![image](https://github.com/user-attachments/assets/3feb8647-869c-4ae6-a666-69a9496a833a)
 
+drupal site renders with localhost/nags-with-notions4.0/web
+![image](https://github.com/user-attachments/assets/e7da21d9-174a-4412-935a-9d279c807906)
+
+php settings in config.inc.php that much match settings in phpmyadmin for me not to get locked out
+![image](https://github.com/user-attachments/assets/e2337e36-73be-47a7-92dc-c33595fdf48c)
+
+set this in default.settings.php
+![image](https://github.com/user-attachments/assets/e6cab6d1-f6fc-4acc-b79f-f401755f9a32)
+
+in etc/my.cnf the socket is 
+![image](https://github.com/user-attachments/assets/122d3b14-2945-4078-9d44-0bdaa970365b)
+
+which seems correct.
+
+went to xampp phpmyadmin
+Set up a new db 'mysite'
+Then in the drupal ui db set up. I entered mysite, user root & the default root password `Sunshine7!` and it worked!
+
+This was automatically created in settings.php
+![image](https://github.com/user-attachments/assets/8322be2c-fe7e-424d-897c-fcc8b204dfdd)
+
+changed 'localhost' to '127.0.0.1' in Connection.php
+
+uncommented this in settings.php
+![image](https://github.com/user-attachments/assets/63fc0472-1128-4cc0-a889-593a4090cb65)
+
+The ::: may be an issue
+![image](https://github.com/user-attachments/assets/1cbdd7d5-1696-462b-b7fc-f878d2898314)
+
+Used
+```
+lando mysql
+
+```
+got the following
+![image](https://github.com/user-attachments/assets/f2b4990c-8249-47ba-9200-fbff78d863f2)
+
+This is a db in a docker container & may explain why it's not linking to mysql at localhost/127.0.0.1
+
+
+
+🎉 🎉 🎉 Finally - i was using mysql settings for the xampp mysql but lando uses one in a container. Changing the host to 'database' was the 
+biggest difference. 
+THis came from the [lando docs](https://docs.lando.dev/plugins/drupal/config.html)
+![image](https://github.com/user-attachments/assets/9c30869b-d101-4167-8004-27dadfd5fb3f)
+
+I wasn't doing this:
+![image](https://github.com/user-attachments/assets/0726acad-2e2c-4f69-8266-6d7243713f61)
+
+
+![image](https://github.com/user-attachments/assets/69ae6f41-43d7-4aa7-897a-515a84e087e0)
+
+[lando & phpmyadmin](https://blog.42mate.com/using-phpmyadmin-on-lando/)
+
+## Lando
+
+```
+lando ssh -s appserver -c env | grep LANDO_
+```
+Gave me all the lando env info
+![image](https://github.com/user-attachments/assets/fde71135-c2da-40cd-82e6-2fb5d5040d1c)
+
+used 
+```
+lando drush si
+```
+![image](https://github.com/user-attachments/assets/bf39b5a8-b4cb-4164-8d74-7a883b3e5c20)
+
+
+Added this to settings.php
+![image](https://github.com/user-attachments/assets/b8239320-d12b-4eaa-8d62-1113907b70f3)
+and site shows locally!
+
+![image](https://github.com/user-attachments/assets/1a67bf96-4819-46eb-baba-188c4055e6e9)
+
+Used this
+```
+![image](https://github.com/user-attachments/assets/eca55bd3-dd37-4a64-9a26-1928b45e6c32)
+```
+Now in as admin
+![image](https://github.com/user-attachments/assets/42701923-3ff9-4a47-9486-7b2b1ef23d0b)
+
+Local to terminal working
+![image](https://github.com/user-attachments/assets/efc08d6f-a33b-453a-832a-a375c5e0e72d)
+
+
+
+
+
+
+
 
 
 
