@@ -169,6 +169,43 @@ Uninstall xampp & will go again tomorrow
 
 [Re-installed xampp & found reason why it may get blocked](https://github.com/JWalshe86/dotfiles_github/wiki/Xampp#install-xampp)
 
+![image](https://github.com/user-attachments/assets/e83e3925-e35b-4c5c-8af4-a9c7b9b57215)
+
+## Retry connect to drupal using xampp
+
+Used 
+```
+lando composer create-project drupal/recommended-project nags-with-notions4
+```
+![image](https://github.com/user-attachments/assets/6e00ca1c-72d5-4a00-8b17-39b3c04c47eb)
+
+Used 
+```
+lando init
+```
+![image](https://github.com/user-attachments/assets/0c65b342-4012-4ba3-ba84-d3070f26e6f9)
+
+lando installs composer to local/bin/composer
+
+installing drush with
+```
+lando composer require drush/drush
+```
+🐛 
+![image](https://github.com/user-attachments/assets/a350afb7-b989-4c30-abb4-a727788d62c2)
+
+went to sites/default/settings.php
+BEFORE
+![image](https://github.com/user-attachments/assets/d4a19a3e-5b9f-4cad-af37-035b46291526)
+After
+![image](https://github.com/user-attachments/assets/924a6da3-1a52-4ab1-a6ea-504977c8acc0)
+
+Created drupal db & password is drupal
+![image](https://github.com/user-attachments/assets/e72f6dd7-af78-4136-8ead-e2036357df2c)
+
+![image](https://github.com/user-attachments/assets/3feb8647-869c-4ae6-a666-69a9496a833a)
+
+
 
 
 
