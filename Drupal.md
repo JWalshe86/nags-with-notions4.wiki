@@ -290,8 +290,21 @@ Now in as admin
 Local to terminal working
 ![image](https://github.com/user-attachments/assets/efc08d6f-a33b-453a-832a-a375c5e0e72d)
 
+## [Upload local drupal site to Cpanel](https://youtu.be/QbLIDireUSg?si=hRPiLPn3B_cC1ZFP)
 
+## PHPMYADMIN & LANDO
 
+The following code in .lando.yml allowed phpmyadmin to render & it has the drupal10 db
+🎉 
+![image](https://github.com/user-attachments/assets/23ddd653-c64f-47b9-bf85-8f3ffc68e213)
+
+* Export localhost drupal10 db
+![image](https://github.com/user-attachments/assets/3f00fdd4-0eec-40d1-bb77-861f68717baf)
+
+Imported drupal 10 db to cpanel on newly created drupal10 db for cpanel
+![image](https://github.com/user-attachments/assets/32ac75a0-8526-40fa-b6a4-17abe3561aec)
+
+this video showed [how to edit settings.php in cpanel](https://youtu.be/tSKdOkEFvzY?si=uBCk9L2X9hrMXgTY)
 
 
 
