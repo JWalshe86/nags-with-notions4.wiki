@@ -306,9 +306,16 @@ Imported drupal 10 db to cpanel on newly created drupal10 db for cpanel
 
 this video showed [how to edit settings.php in cpanel](https://youtu.be/tSKdOkEFvzY?si=uBCk9L2X9hrMXgTY)
 
+looks like uploaded drupal site working
+![image](https://github.com/user-attachments/assets/3321a3cd-ef22-40f8-949e-1a80aa2d7a31)
 
+Drupal already installed
+![image](https://github.com/user-attachments/assets/3dc8ff45-732e-47b7-9e2a-22691fe095f2)
 
+Looks like I can [clone using Softaculous](https://www.softaculous.com/docs/enduser/clone/)
 
+Doesn't work
+I can download the dir for the drupal site from cpanel & use it locally
 
 
 
