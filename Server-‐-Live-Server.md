@@ -31,6 +31,8 @@ git clone https://github.com/wolandark/vim-live-server.git ~/.vim/pack/plugins/s
 ```
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/3d8ce419-5d34-42e2-a38d-e2535c5220dc)
 
-🐛 [Failed to open stream: Permission denied in include() (line 571 of /opt/lampp/htdocs/nags-with-notions4.0/vendor/composer/ClassLoader.php).](
+🐛 Failed to open stream: Permission denied in include() (line 571 of /opt/lampp/htdocs/nags-with-notions4.0/vendor/composer/ClassLoader.php).
+
 ![image](https://github.com/user-attachments/assets/48f7bd78-c50a-4f28-9331-04e4bab1a5a3)
-)
+
+This error was because I needed to run the site on Lando & not xampp
