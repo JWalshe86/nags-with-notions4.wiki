@@ -41,6 +41,8 @@ This error was because I needed to run the site on Lando & not xampp
 
 Fix drupal si page rendering instead of normal site upon running lando start 
 
+I accidently deleted settings.php. This shows that I need to have this site on github.
 
-
+Putting settings.php back & site now runs 
+![image](https://github.com/user-attachments/assets/9b02f3c2-eb33-4f08-8efe-a5009b0bd294)
 
