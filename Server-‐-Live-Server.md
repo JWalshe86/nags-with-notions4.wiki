@@ -30,3 +30,5 @@ StartLiveServer started working after the following command:
 git clone https://github.com/wolandark/vim-live-server.git ~/.vim/pack/plugins/start/vim-live-server/
 ```
 ![image](https://github.com/JWalshe86/nags-with-notions4/assets/139468339/3d8ce419-5d34-42e2-a38d-e2535c5220dc)
+
+🐛 [Failed to open stream: Permission denied in include() (line 571 of /opt/lampp/htdocs/nags-with-notions4.0/vendor/composer/ClassLoader.php).](Failed to open stream: Permission denied in include() (line 571 of /opt/lampp/htdocs/nags-with-notions4.0/vendor/composer/ClassLoader.php).)
