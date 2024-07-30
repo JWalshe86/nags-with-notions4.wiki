@@ -320,4 +320,4 @@ I can download the dir for the drupal site from cpanel & use it locally
 
 [how upload drupal to cpanel](https://cpanel.net/blog/tips-and-tricks/how-to-clone-a-website-in-cpanel/)
 
-
+[edit site cloning](https://github.com/JWalshe86/nags-with-notions4/wiki/Drupal/_edit)
