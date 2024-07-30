@@ -385,7 +385,18 @@ $databases['default']['default'] = array (
 );
 $settings['config_sync_directory'] = 'sites/default/files/config_RE86HzW1_dldTl1lUF1w99J0867nLD7oIZy9ES9nCLkXUdKA7bjYqinp-iXFe20PmalLEthSvw/sync';
 ```
-
+Trusted host patterns:
+```
+$settings['trusted_host_patterns'] = [
+    '^localhost$',
+    '^nagswithnotions\.ie$',
+    '^127\.0\.0\.1$',    
+    '^lndo\.site$',
+    '^.+\.lando\.site$',
+    '^lando\.site$',
+    '^nags-with-notions40\.lando\.site$',
+];
+```
 
 
 
