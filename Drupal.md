@@ -318,6 +318,45 @@ Doesn't work
 I can download the dir for the drupal site from cpanel & use it locally
 
 
-[how upload drupal to cpanel](https://cpanel.net/blog/tips-and-tricks/how-to-clone-a-website-in-cpanel/)
+[how to manually clone a site using cpanel](https://cpanel.net/blog/tips-and-tricks/how-to-clone-a-website-in-cpanel/)
+ * copied all files into new dir in cpanels file manager
+ * compressed the new dir
+ *  downloaded the compressed dir
+ * extracted it to \\wsl.localhost\Ubuntu\opt\lampp\htdocs
+Pretty high volume..
+![image](https://github.com/user-attachments/assets/d5ac7699-a06d-475b-b49b-8b9b2208003e)
+
+* Created new database in landos phpmyadmin `nags-with-notions4.0_copy`
+* Exported db from cpanels phpmyadmin
+* Imported cpanels sql into lando's phpmyadmin
+![image](https://github.com/user-attachments/assets/778d5055-23d6-4391-ba83-7cc25d8e2e0b)
+Put this code at base of settings.php in newly moved nwn4.0_copy
+```
+$databases['default']['default'] = array (
+  'database' => 'nags-with-notions4.0_copy',
+  'username' => 'root',
+  'password' => 'Sunshine7!',
+  'prefix' => '',
+  'host' => 'database',
+  'port' => '3306',
+  'isolation_level' => '',
+  'driver' => 'mysql',
+  'namespace' => 'Drupal\\mysql\\Driver\\Database\\mysql',
+  'autoload' => 'core/modules/mysql/src/Driver/Database/mysql/',
+);
+$settings['config_sync_directory'] = 'sites/default/files/';
+```
+
+
+
+
+
+
+
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
 
 [edit site cloning](https://github.com/JWalshe86/nags-with-notions4/wiki/Drupal/_edit)
