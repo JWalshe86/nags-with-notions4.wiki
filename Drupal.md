@@ -318,6 +318,6 @@ Doesn't work
 I can download the dir for the drupal site from cpanel & use it locally
 
 
-
+[how upload drupal to cpanel](https://cpanel.net/blog/tips-and-tricks/how-to-clone-a-website-in-cpanel/)
 
 
