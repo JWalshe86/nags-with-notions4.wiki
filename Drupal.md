@@ -349,7 +349,22 @@ $settings['config_sync_directory'] = 'sites/default/files/';
 
 Getting a 403 error when using the copied version of nwn
 
-
+These settings allow me to enter the drupal site for nwn4.0
+```
+$databases['default']['default'] = array (
+  'database' => 'drupal10',
+  'username' => 'drupal10',
+  'password' => 'drupal10',
+  'prefix' => '',
+  'host' => 'database',
+  'port' => '3306',
+  'isolation_level' => '',
+  'driver' => 'mysql',
+  'namespace' => 'Drupal\\mysql\\Driver\\Database\\mysql',
+  'autoload' => 'core/modules/mysql/src/Driver/Database/mysql/',
+);
+$settings['config_sync_directory'] = 'sites/default/files/config_RE86HzW1_dldTl1lUF1w99J0867nLD7oIZy9ES9nCLkXUdKA7bjYqinp-iXFe20PmalLEthSvw/sync';
+```
 
 
 
