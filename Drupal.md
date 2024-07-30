@@ -366,8 +366,25 @@ $databases['default']['default'] = array (
 $settings['config_sync_directory'] = 'sites/default/files/config_RE86HzW1_dldTl1lUF1w99J0867nLD7oIZy9ES9nCLkXUdKA7bjYqinp-iXFe20PmalLEthSvw/sync';
 ```
 
+🎉 🎉 💯 Successfully cloned local drupal site to cpanel
+![image](https://github.com/user-attachments/assets/73b815ec-7e68-4b8d-a568-d5cbc2343119)
 
-
+cpanel settings.php
+```
+$databases['default']['default'] = array (
+  'database' => 'ol5wws00_nags-with-notions4.0',
+  'username' => 'ol5wws00_root',
+  'password' => 'Sunshine7!!',
+  'prefix' => '',
+  'host' => 'localhost',
+  'port' => '3306',
+  'isolation_level' => '',
+  'driver' => 'mysql',
+  'namespace' => 'Drupal\\mysql\\Driver\\Database\\mysql',
+  'autoload' => 'core/modules/mysql/src/Driver/Database/mysql/',
+);
+$settings['config_sync_directory'] = 'sites/default/files/config_RE86HzW1_dldTl1lUF1w99J0867nLD7oIZy9ES9nCLkXUdKA7bjYqinp-iXFe20PmalLEthSvw/sync';
+```
 
 
 
