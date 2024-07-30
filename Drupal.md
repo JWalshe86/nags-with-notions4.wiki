@@ -347,7 +347,7 @@ $databases['default']['default'] = array (
 $settings['config_sync_directory'] = 'sites/default/files/';
 ```
 
-
+Getting a 403 error when using the copied version of nwn
 
 
 
