@@ -37,7 +37,9 @@ git clone https://github.com/wolandark/vim-live-server.git ~/.vim/pack/plugins/s
 
 This error was because I needed to run the site on Lando & not xampp
 
-##  Fix drupal si page rendering instead of normal site upon running lando start #16
+##  Drupal SI page show #16
+
+Fix drupal si page rendering instead of normal site upon running lando start 
 
 
 
